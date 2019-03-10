@@ -7,7 +7,7 @@
 * [Can I zoom in with ClassicUO?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#can-i-zoom-in-with-classicuo)
 * [How do I reset my zoom level?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#how-do-i-reset-my-zoom-level)
 * [Can I use Steam with ClassicUO?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#can-i-use-steam-with-classicuo)
-* How do I get Organizer, Buy, and Restock Agents to work in Razor?
+* [How do I get Organizer, Buy, and Restock Agents to work in Razor?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#How do I get Organizer, Buy, and Restock Agents to work in Razor?)
 
 ## How do I turn off the pink highlight on my cursor?
 
@@ -68,3 +68,14 @@ You can set a hotkey to go back to the default zoom level
 Short Answer: No
 
 Long Answer: No.  The developer of Steam has never released the source code so we cannot support the assistant.  Multiple people have tried to contact him through different means that have been found on the internet, but no one (to our knowledge) has received a response. 
+
+***
+## How do I get Organizer, Buy, and Restock Agents to work in Razor?
+Open your ClasicUO.exe.Config file with any text editor and add the following into the <appSettings> section.
+You can adjust the numerical values to however many of each agent type you'd like to show up in Razor.​
+
+`<add key="MaxOrganizerAgents" value="20"/> `
+`<add key="MaxBuyAgents" value="10"/> `
+`<add key="MaxRestockAgents" value="10"/>`
+
+***
