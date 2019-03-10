@@ -30,9 +30,11 @@ There are 2 ways to do this.
 ![](http://forums.uooutlands.com/index.php?attachments/drag-resize-gif.1598/)
 
 2. Input your desired settings in the Options > Video Settings
-> You can also lock your screen size to prevent resizing by dragging, or moving the gameplay window around the screen.
+
+You can also lock your screen size to prevent resizing by dragging, or moving the gameplay window around the screen.
 
 ![](http://forums.uooutlands.com/index.php?attachments/type-resize-gif.1599/)
+
 _Forgive the ghosting at the end, that's from the screen recorder and not the client_
 
 ***
