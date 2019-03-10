@@ -74,10 +74,8 @@ Long Answer: No.  The developer of Steam has never released the source code so w
 Open your ClasicUO.exe.Config file with any text editor and add the following into the <appSettings> section.
 You can adjust the numerical values to however many of each agent type you'd like to show up in Razor.​
 
-> `<add key="MaxOrganizerAgents" value="20"/> `
-
-> `<add key="MaxBuyAgents" value="10"/> `
-
-> `<add key="MaxRestockAgents" value="10"/>`
+> <add key="MaxOrganizerAgents" value="20"/> `
+<add key="MaxBuyAgents" value="10"/> `
+<add key="MaxRestockAgents" value="10"/>`
 
 ***
