@@ -1,7 +1,7 @@
-Frequently Asked Questions
+# Frequently Asked Questions
 
 
-How do I turn off the pink highlight on my cursor?
+### How do I turn off the pink highlight on my cursor?
 
 You can toggle "Highlight game objects" in Options > General
 
