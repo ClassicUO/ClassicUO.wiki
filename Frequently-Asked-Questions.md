@@ -1,6 +1,7 @@
 ### How do I turn off the pink highlight on my cursor?
 
 You can toggle "Highlight game objects" in Options > General
+
 ![](http://forums.uooutlands.com/index.php?attachments/highlight-gif.1600/)
 
 ***
@@ -9,11 +10,15 @@ You can toggle "Highlight game objects" in Options > General
 
 On the menubar, click "Debug"
 
+![](http://forums.uooutlands.com/index.php?attachments/debug-gif.1601/)
+
 ***
 
 ### HELP, I have green boxes around everything on my screen!
 
 You simply need to turn off "Debug Mode" in Options > Video 
+
+![](http://forums.uooutlands.com/index.php?attachments/vid-debug-gif.1602/)
 
 ***
 
@@ -22,12 +27,13 @@ You simply need to turn off "Debug Mode" in Options > Video
 There are 2 ways to do this.
 
 1. Drag the corner of the game window to your desired size.
+![](http://forums.uooutlands.com/index.php?attachments/drag-resize-gif.1598/)
 
 2. Input your desired settings in the Options > Video Settings
+> You can also lock your screen size to prevent resizing by dragging, or moving the gameplay window around the screen.
 
-You can also lock your screen size to prevent resizing by dragging, or moving the gameplay window around the screen.
-
-Forgive the ghosting at the end, that's from the screen recorder and not the client
+![](http://forums.uooutlands.com/index.php?attachments/type-resize-gif.1599/)
+_Forgive the ghosting at the end, that's from the screen recorder and not the client_
 
 ***
 ### Can I zoom in with ClassicUO?
