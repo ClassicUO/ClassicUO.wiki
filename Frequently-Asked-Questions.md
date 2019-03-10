@@ -41,7 +41,6 @@ There are 2 ways to do this.
 ![](http://forums.uooutlands.com/index.php?attachments/drag-resize-gif.1598/)
 
 2. Input your desired settings in the Options > Video Settings
-
 ![](http://forums.uooutlands.com/index.php?attachments/type-resize-gif.1599/)
 
 You can also lock your screen size to prevent resizing by dragging, or moving the gameplay window around the screen.
@@ -55,15 +54,12 @@ You can "Enable in game zoom scaling" under Options > Video
 
 To zoom, just use your mouse wheel
 
-You can also "Save scale after close client" to save your zoom level.
-
+_You can also "Save scale after close client" to save your zoom level._
+![](http://forums.uooutlands.com/index.php?attachments/zoom-gif.1603/)
 ***
 ## How do I reset my zoom level?
-
-
 You can set a hotkey to go back to the default zoom level
-
-
+![](http://forums.uooutlands.com/index.php?attachments/reset-zoom-gif.1656/)
 
 ***
 
