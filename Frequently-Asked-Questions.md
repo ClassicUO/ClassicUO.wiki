@@ -1,3 +1,13 @@
+FAQ List 
+[How do I turn off the pink highlight on my cursor?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#how-do-i-turn-off-the-pink-highlight-on-my-cursor)
+[How do I get this debug gump off my screen?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#how-do-i-get-this-debug-gump-off-my-screen)
+HELP, I have green boxes around everything on my screen!
+How do I resize my game window?
+Can I zoom in with ClassicUO?
+How do I reset my zoom level?
+Can I use Steam with ClassicUO?
+How do I get Organizer, Buy, and Restock Agents to work in Razor?
+
 ## How do I turn off the pink highlight on my cursor?
 
 ### You can toggle "Highlight game objects" in Options > General
