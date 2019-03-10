@@ -8,3 +8,5 @@ New Features
 * Static and Tile Fields
 * Show mobile HP
 * Anchored spell and status bars
+* New gump style
+* Stylized game elements
