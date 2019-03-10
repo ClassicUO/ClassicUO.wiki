@@ -1,1 +1,10 @@
 New Features
+
+* Full FPS scale, up to 250 FPS
+* Enhanced in game hotkey/macro system
+* Zoom game window size
+* Turn static tiles on/off (tree hack, roof tiles, etc)
+* Highlight mobiles based on status (poison, paralyzed, etc)
+* Static and Tile Fields
+* Show mobile HP
+* Anchored spell and status bars
