@@ -80,7 +80,7 @@ You can adjust the numerical values to however many of each agent type you'd lik
 
 <add key="MaxBuyAgents" value="10"/>
 
-<add key="MaxRestockAgents" value="10"/>
+<add key="MaxRestockAgents" value="10"/> ```
 
 ***
 ## How do I save my Razor profiles when updating to the newest release?
