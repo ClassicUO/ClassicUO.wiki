@@ -7,7 +7,7 @@
 * [Can I zoom in with ClassicUO?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#can-i-zoom-in-with-classicuo)
 * [How do I reset my zoom level?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#how-do-i-reset-my-zoom-level)
 * [Can I use Steam with ClassicUO?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#can-i-use-steam-with-classicuo)
-* How do I save my Razor profiles when updating to the newest release?
+* [How do I save my Razor profiles when updating to the newest release?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#how-do-i-save-my-razor-profiles-when-updating-to-the-newest-release)
 * [How do I get Organizer, Buy, and Restock Agents to work in Razor?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#how-do-i-get-organizer-buy-and-restock-agents-to-work-in-razor)
 
 
