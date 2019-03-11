@@ -8,6 +8,7 @@
 * [How do I reset my zoom level?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#how-do-i-reset-my-zoom-level)
 * [Can I use Steam with ClassicUO?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#can-i-use-steam-with-classicuo)
 * [How do I get Organizer, Buy, and Restock Agents to work in Razor?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#how-do-i-get-organizer-buy-and-restock-agents-to-work-in-razor)
+* How do I save my Razor profiles when updating to the newest release?
 
 ## How do I turn off the pink highlight on my cursor?
 
@@ -80,3 +81,11 @@ You can adjust the numerical values to however many of each agent type you'd lik
 <add key="MaxBuyAgents" value="10"/>
 
 <add key="MaxRestockAgents" value="10"/>
+
+***
+## How do I save my Razor profiles when updating to the newest release?
+You can simply copy your Razor profiles folder to your desktop, and then paste it back into you Assistant folder after you extract the new files from the zip.
+
+1. Go to your Assistant folder in your ClassicUO install directory [ C:\Program Files (x86)\ClassicUO\Data\Plugins\Assistant ] and copy your [ Profiles ] folder to your desktop.
+2. Now extract the contents of the new .zip file into your ClassicUO install directory [ C:\Program Files (x86)\ClassicUO ] overwriting all the files.
+3. Copy your [ Profiles ] folder back into the [ Assistant ] folder.
