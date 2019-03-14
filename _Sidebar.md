@@ -1,4 +1,5 @@
 * [**Home**](https://github.com/andreakarasho/ClassicUO/wiki)
+* [**New Features**](https://github.com/andreakarasho/ClassicUO/wiki/New-Features)
 * [**Help**](https://github.com/andreakarasho/ClassicUO/wiki/Help)
   * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
   * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
@@ -11,4 +12,3 @@
   * [Fonts](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Fonts)
   * [Speech](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Speech)
   * [Combat](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Combat)
-* [**New Features**](https://github.com/andreakarasho/ClassicUO/wiki/New-Features)
