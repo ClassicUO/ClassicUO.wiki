@@ -1,5 +1,3 @@
-# FAQ List 
-
 <details>
 <summary>How do I turn off the pink highlight on my cursor?</summary>
 
