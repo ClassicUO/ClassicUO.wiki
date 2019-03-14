@@ -1,5 +1,4 @@
 ![General Page 1](https://i.postimg.cc/WzMSYwyk/General-1.png)
-![General Page 2](https://i.postimg.cc/wxJWB9Bj/General-2.png)
 
 **FPS**: Sets your games Frames per Second.  More frames = smoother game play.  120-160 is a good range.
 
@@ -22,6 +21,8 @@
 **Close healthbar gump when**: Allows you to enable the health bars to close [Never] [Mobile not exist] [Mobile is dead]
 
 **Mobiles status Highlighted by state**:: Will highlight a mob to a bright color based on the status (poisoned, yellow hits, paralysed)
+
+![General Page 2](https://i.postimg.cc/wxJWB9Bj/General-2.png)
 
 **Hide roofs**: Hides all static roof tiles
 
