@@ -1,4 +1,3 @@
-* [General](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu#General)
 * [Sounds](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu#Sounds)
 * [Video](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu#Video)
 * [Macro](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu#Macro)
@@ -7,7 +6,7 @@
 * [Speech](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu#Speech)
 * [Combat](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu#Combat)
 
-## General
+[## General](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu#General)
 
 ## Sounds
 
