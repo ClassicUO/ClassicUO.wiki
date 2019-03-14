@@ -1,5 +1,6 @@
-ClassicUO options menu is based on the menu in the original client, but aims to give added features and settings to users that are valuable for modern UO freeshards.  
+The option menu in ClassicUO is based on the menu in the original client, but aims to give added features and settings to users that are valuable for modern UO freeshards.  
 
+You can see each tab from the options menu along with descriptions of what each setting does on the pages below.
 * [General](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-General)
 * [Sounds](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Sounds)
 * [Video](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Video)
