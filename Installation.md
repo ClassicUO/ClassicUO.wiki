@@ -6,7 +6,8 @@ Current Release: **Alpha 3** [ [https://github.com/andreakarasho/ClassicUO/relea
 <details>
 <summary>Click to open settings.json</summary>
 
-```{
+```json
+{
 "username": "",
 "password": "",
 "ip": "SERVER IP HERE",
@@ -27,7 +28,8 @@ Current Release: **Alpha 3** [ [https://github.com/andreakarasho/ClassicUO/relea
 "login_music_volume": 2,
 "shard_type": 2,
 "fixed_time_step": true
-}```
+}
+```
 </details>
 
 4. Run ClassicUO.exe and ENJOY!
