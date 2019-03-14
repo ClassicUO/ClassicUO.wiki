@@ -1,4 +1,4 @@
-How to Download and Install ClassicUO
+## How to Download and Install ClassicUO
 1. Head over to the development Github and download the latest release .zip file.
 Current Release: **Alpha 3** [ [https://github.com/andreakarasho/ClassicUO/releases/tag/alpha3](https://github.com/andreakarasho/ClassicUO/releases/tag/alpha3) ]​
 2. Open the .zip folder and extract to a location of your choosing. I chose [**C:\Program Files (x86)\ClassicUO**]
