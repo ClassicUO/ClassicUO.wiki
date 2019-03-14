@@ -10,6 +10,8 @@
 
 
 ## General
+[General Page 1](https://postimg.cc/1V3pfwsm)[General Page 2](https://postimg.cc/RqS1s5fk)
+
 **FPS**: Sets your games Frames per Second.  More frames = smoother game play.  120-160 is a good range.
 
 **Login FPS**: Sets the FPS for the login screens.  Normally you wont have to mess with this.
