@@ -5,6 +5,7 @@ Current Release: **Alpha 3** [ [https://github.com/andreakarasho/ClassicUO/relea
 3. Copy and paste the following information into a new text document and save it as [ **settings.json** ] in your ClassicUO folder.
 <details>
 <summary>Click to open settings.json</summary>
+
 ```{
 "username": "",
 "password": "",
