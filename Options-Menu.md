@@ -10,7 +10,7 @@
 
 
 ## General
-[General Page 1](https://postimg.cc/1V3pfwsm)[General Page 2](https://postimg.cc/RqS1s5fk)
+[General Page 1](https://i.postimg.cc/WzMSYwyk/General-1.png)[General Page 2]![General Page 2](https://i.postimg.cc/wxJWB9Bj/General-2.png)
 
 **FPS**: Sets your games Frames per Second.  More frames = smoother game play.  120-160 is a good range.
 
