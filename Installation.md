@@ -6,7 +6,7 @@ Current Release: **Alpha 3** [ [https://github.com/andreakarasho/ClassicUO/relea
 <details>
 <summary>Click to open settings.json</summary>
 
-```javascript
+```json
 {
 "username": "",
 "password": "",
