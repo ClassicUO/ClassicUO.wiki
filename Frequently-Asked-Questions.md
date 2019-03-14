@@ -10,9 +10,9 @@
 * [How do I save my Razor profiles when updating to the newest release?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#how-do-i-save-my-razor-profiles-when-updating-to-the-newest-release)
 * [How do I get Organizer, Buy, and Restock Agents to work in Razor?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#how-do-i-get-organizer-buy-and-restock-agents-to-work-in-razor)
 
-
+## How do I turn off the pink highlight on my cursor?
 <details>
-<summary>## How do I turn off the pink highlight on my cursor?</summary>
+<summary>How do I turn off the pink highlight on my cursor?</summary>
 
 ### You can toggle "Highlight game objects" in Options > General
 
