@@ -4,8 +4,8 @@ Current Release: **Alpha 3** [ [https://github.com/andreakarasho/ClassicUO/relea
 2. Open the .zip folder and extract to a location of your choosing. I chose [ **C:\Program Files (x86)\ClassicUO** ]
 3. Copy and paste the following information into a new text document and save it as [ **settings.json** ] in your ClassicUO folder.
 <details>
-<summary>settings.json</summary>
-{
+<summary>Click to open settings.json</summary>
+```{
 "username": "",
 "password": "",
 "ip": "SERVER IP HERE",
@@ -26,6 +26,8 @@ Current Release: **Alpha 3** [ [https://github.com/andreakarasho/ClassicUO/relea
 "login_music_volume": 2,
 "shard_type": 2,
 "fixed_time_step": true
-}</details>
+}```
+</details>
+
 4. Run ClassicUO.exe and ENJOY!
 _NOTE: Running it as admin is the preferred start up method.​_
