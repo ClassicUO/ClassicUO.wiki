@@ -11,12 +11,13 @@
 * [How do I get Organizer, Buy, and Restock Agents to work in Razor?](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions#how-do-i-get-organizer-buy-and-restock-agents-to-work-in-razor)
 
 
-## How do I turn off the pink highlight on my cursor?
+<details>
+<summary>## How do I turn off the pink highlight on my cursor?</summary>
 
 ### You can toggle "Highlight game objects" in Options > General
 
 ![](http://forums.uooutlands.com/index.php?attachments/highlight-gif.1600/)
-
+</details>
 ***
 
 ## How do I get this debug gump off my screen?
@@ -74,6 +75,8 @@ Long Answer: No.  The developer of Steam has never released the source code so w
 ***
 
 ## How do I save my Razor profiles when updating to the newest release?
+_Your Razor profile(s) shouldn't be overwritten, unless you only use the default profile.  If that's the case, follow these directions._
+
 You can simply copy your Razor profiles folder to your desktop, and then paste it back into you Assistant folder after you extract the new files from the zip.
 
 1. Go to your Assistant folder in your ClassicUO install directory [ C:\Program Files (x86)\ClassicUO\Data\Plugins\Assistant ] and copy your [ Profiles ] folder to your desktop.
