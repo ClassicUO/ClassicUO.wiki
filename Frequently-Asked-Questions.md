@@ -14,17 +14,21 @@
 <details>
 <summary>How do I turn off the pink highlight on my cursor?</summary>
 
-### You can toggle "Highlight game objects" in Options > General
+You can toggle "Highlight game objects" in Options > General
 
 ![](http://forums.uooutlands.com/index.php?attachments/highlight-gif.1600/)
 </details>
+
 ***
 
 ## How do I get this debug gump off my screen?
+<details>
+<summary>How do I get this debug gump off my screen?</summary>
 
 On the menubar, click "Debug"
 
 ![](http://forums.uooutlands.com/index.php?attachments/debug-gif.1601/)
+</details>
 
 ***
 
