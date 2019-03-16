@@ -12,4 +12,4 @@
   * [Fonts](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Fonts)
   * [Speech](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Speech)
   * [Combat](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Combat)
-* [Donate](https://github.com/andreakrasho/ClassicUO/wiki/Donate)
+* [**Donate**](https://github.com/andreakrasho/ClassicUO/wiki/Donate)
