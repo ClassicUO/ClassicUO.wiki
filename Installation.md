@@ -2,7 +2,7 @@
 1. Head over to the development Github and download the latest release .zip file.
 Release: [ [https://github.com/andreakarasho/ClassicUO/releases](https://github.com/andreakarasho/ClassicUO/releases/) ]​
 2. Open the .zip folder and extract to a location of your choosing. I chose [**C:\Program Files (x86)\ClassicUO**]
-3. Copy and paste the following information into a new text document and save it as [**settings.json**] in your ClassicUO folder.
+3. Copy and paste the following information into a new text document and save it as [**settings.json**] in your ClassicUO folder.  _Don't forget to fill out the Server IP, Server Port, your UO Directory, and UO Client Version._
 <details>
 <summary>Click to open settings.json</summary>
 
@@ -34,3 +34,11 @@ Release: [ [https://github.com/andreakarasho/ClassicUO/releases](https://github.
 
 4. Run ClassicUO.exe and ENJOY!
 _NOTE: Running it as admin is the preferred start up method.​_
+
+## Running ClassicUO on MacOS
+1. Download the UO client for whichever shard you play on, and extract/install.
+2. Download ClassicUO following the steps above.
+3. Download mono 5.18.1.0 from [this link](https://www.mono-project.com/download/stable/#download-mac) and install
+4. Open a terminal window and type in: `mono /path/to/ClassicUO.exe` to run ClassicUO.
+
+_Note: Razor currently **will not** work on MacOS with mono.  Some other features may not work entirely with MacOS._
