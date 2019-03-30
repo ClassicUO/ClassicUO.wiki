@@ -5,4 +5,4 @@ Example of the Spell Icon anchor system.
 3. Group cannot be close by just right clicking like a standard gump.
 3. Hold the **alt** key to bring up the unlock option to remove a single icon, or to close the group as a whole
 
-![](https://i.postimg.cc/tCg1xmwJ/spell-icons.gif)
+![](https://i.postimg.cc/tT2qR9X5/spell-icons.gif)
