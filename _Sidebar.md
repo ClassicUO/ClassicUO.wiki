@@ -1,5 +1,6 @@
 * [**Home**](https://github.com/andreakarasho/ClassicUO/wiki)
 * [**New Features**](https://github.com/andreakarasho/ClassicUO/wiki/New-Features)
+  * [Anchor System](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System)
 * [**Help**](https://github.com/andreakarasho/ClassicUO/wiki/Help)
   * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
   * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
