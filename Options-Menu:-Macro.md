@@ -7,6 +7,8 @@
 **Empty Box (top):** Input hotkey to play the macro.  When keys are inputted, a checkmark or x-mark appear to confirm or clear the hotkey.  *You __must__ click confirm hotkey before saving the macro*
 
 **Dropdown Box:** Select the action of your macro.  Default UO actions are available. 
+<details>
+<summary>Drop down actions</summary>
 
 ```
 Say
@@ -69,3 +71,5 @@ BandageTarget
 ToggleGargoyleFly
 DefaultScale
 ```
+
+</details>
