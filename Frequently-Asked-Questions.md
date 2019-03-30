@@ -1,4 +1,22 @@
 <details>
+<summary>How to I fix an error that says something about "Ultima, Version=4.3.3.0"</summary>
+
+### Your Ultima.dll is locked. 
+ 
+This has been fixed in most releases, but there are some files that were published before the fix that are still floating around.
+
+1. Go to your ClassicUO folder, then navigate to Data>Plugins>Assistant
+2. Right click on Ultima.dll and click Properties
+3. At the bottom under "Security" click "Unblock"
+
+![](https://i.postimg.cc/FK0tbgqy/unblock.png)
+
+
+***
+
+</details>
+
+<details>
 <summary>How do I turn off the pink highlight on my cursor?</summary>
 
 ### You can toggle "Highlight game objects" in Options > General
