@@ -16,6 +16,10 @@
 
 **Debugging mode:**  Highlights boxes and labels with a green boarder.
 
+**Enable Death Screen:** Enables the black screen with "You have died".
+
+**Black & White mode for dead player:** Enables black & white mode when your character is dead in the world.
+
 **Status gump type:** Select "Old", "Modern", or "Outlands" depending on the server version
 
 **Light level:** Check this to enable adjustable light levels.  Slider to increase or decrease set light level.
