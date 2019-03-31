@@ -121,3 +121,12 @@ You can adjust the numerical values to however many of each agent type you'd lik
 ```
 ***
 </details>
+
+<details>
+<summary>How do I get Razor to display counters in the title bar?</summary>
+
+### The current Razor port and CUO cannot display anything in the title bar.
+There will eventually be a fix for this, but its not a priority as its an enhancement and not a core feature.
+
+***
+</details>
