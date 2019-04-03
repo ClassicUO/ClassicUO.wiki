@@ -1,7 +1,8 @@
 ## How to Download and Install ClassicUO
 1. Head over to the development Github and download the [latest release .zip file](https://github.com/andreakarasho/ClassicUO/releases/).
 2. Open the .zip folder and extract to a location of your choosing. I chose [**C:\Program Files (x86)\ClassicUO**]
-3. Copy and paste the following information into a new text document and save it as [**settings.json**] in your ClassicUO folder.  _Don't forget to fill out the Server IP, Server Port, your UO Directory, and UO Client Version._
+3. When you first run the client it will generate a [**settings.json**] file and close the client.  Open the file and fill in the _Server IP, Server Port, your UO Directory, and UO Client Version_. 
+
 <details>
 <summary>Click to open settings.json</summary>
 
@@ -32,6 +33,7 @@
 </details>
 
 4. Run ClassicUO.exe and ENJOY!
+
 _NOTE: Running it as admin is the preferred start up method.​_
 
 ## Running ClassicUO on MacOS
@@ -41,3 +43,11 @@ _NOTE: Running it as admin is the preferred start up method.​_
 4. Open a terminal window and type in: `mono /path/to/ClassicUO.exe` to run ClassicUO.
 
 _Note: Razor currently **will not** work on MacOS with mono.  Some other features may not work entirely with MacOS._
+
+## Installing Dev Builds
+ClassicUO now uses Appveyor to build the dev branch for people that want to test the latest features and bug fixes without compiling themselves.  You can find the Appveyor dev build on Github [here](https://github.com/andreakarasho/ClassicUO/releases/tag/ClassicUO-dev-preview).
+
+You can extract the .zip into any folder and run like you would a normal build of ClassicUO.  When a new build comes out, just copy the files over your existing dev build.
+
+This version DOES NOT include Razor, so you will need to keep a copy of that locally or download it each time and extract into the dev preview folder.
+
