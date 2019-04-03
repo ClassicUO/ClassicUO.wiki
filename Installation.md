@@ -45,7 +45,7 @@ _NOTE: Running it as admin is the preferred start up method.​_
 _Note: Razor currently **will not** work on MacOS with mono.  Some other features may not work entirely with MacOS._
 
 ## Installing Dev Builds
-ClassicUO now uses Appveyor to build the dev branch for people that want to test the latest features and bug fixes without compiling themselves.  You can find the Appveyor dev build on Github [here](https://github.com/andreakarasho/ClassicUO/releases/tag/ClassicUO-dev-preview).
+ClassicUO now uses Appveyor to build the dev branch for people that want to test the latest features and bug fixes without compiling themselves.  You can find the Appveyor dev build on Github [here](https://github.com/andreakarasho/ClassicUO/releases/tag/ClassicUO-dev-preview).  This build is ran every time a commit is made to the dev branch, so it should be the most up to date build possible.
 
 You can extract the .zip into any folder and run like you would a normal build of ClassicUO.  When a new build comes out, just copy the files over your existing dev build.
 
