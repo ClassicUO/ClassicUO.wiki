@@ -128,5 +128,12 @@ You can adjust the numerical values to however many of each agent type you'd lik
 ### The current Razor port and CUO cannot display anything in the title bar.
 There will eventually be a fix for this, but its not a priority as its an enhancement and not a core feature.
 
+A temporary Work around would be to use the "Display Counters" hotkey in Razor.  This will show your counters in the system message location.
+
+![](https://i.postimg.cc/Yq6Q7nVS/Display-Counters.png) 
+
+![](https://i.postimg.cc/Fs5025Tq/counters.png)
+
+
 ***
 </details>
