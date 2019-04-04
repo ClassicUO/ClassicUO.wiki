@@ -13,4 +13,9 @@
   * [Fonts](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Fonts)
   * [Speech](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Speech)
   * [Combat](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Combat)
-* [**Donate**](https://github.com/andreakarasho/ClassicUO/wiki/Donate)
+
+[![**Donate**](https://img.shields.io/badge/paypal-donate-yellow.svg)](https://www.paypal.me/muskara) 
+
+<a href="https://discord.gg/VdyCpjQ">
+        <img src="https://img.shields.io/discord/458277173208547350.svg?logo=discord"
+            alt="Discord"></a> 
