@@ -24,13 +24,13 @@
 
 ![General Page 2](https://i.postimg.cc/wxJWB9Bj/General-2.png)
 
-**Hide roofs**: Hides all static roof tiles
+[**Hide roofs**](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects#hide-roof-tiles): Hides all static roof tiles
 
-**Tree to stumps**: Turns all trees to stumps 
+[**Tree to stumps**](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects#trees-to-stumps): Turns all trees to stumps 
 
-**Hide vegetation**: Hides all ground vegetation 
+[**Hide vegetation**](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects#hide-vegetation): Hides all ground vegetation 
 
-**Marking cave tiles**: Overlays a grid on cave tiles. Useful for mining ore colors.
+[**Marking cave tiles**](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects#mark-cave-tiles): Overlays a grid on cave tiles. Useful for mining ore colors.
 
 **Fields**: Control how fields look.  [Normal] [Static] [Tiles]
 
