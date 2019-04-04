@@ -6,7 +6,7 @@ Hides all roof tiles allowing you to see what (or who) is inside.
 ![](https://i.postimg.cc/Y2Dt6Nj8/roof-tiles.gif)
 
 ## Trees to Stumps
-This will turn all tree trunks to stumps and hide the foliage.
+This will turn all tree trunks to stumps and hides the foliage.
 
 ![](https://i.postimg.cc/NFnYQtZZ/tree-hack.gif)
 
