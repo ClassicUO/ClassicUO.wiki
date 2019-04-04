@@ -1,7 +1,7 @@
 ClassicUO makes it even easier to toggle static objects with options directly in the client.  This cuts out the need for tedious "tree hacks" and other .mul file patches that can corrupt game files.
 
 ## Trees to Stumps
-This will turn all tree trunks to stump and hide the foliage.
+This will turn all tree trunks to stumps and hide the foliage.
 
 ![](https://i.postimg.cc/NFnYQtZZ/tree-hack.gif)
 
