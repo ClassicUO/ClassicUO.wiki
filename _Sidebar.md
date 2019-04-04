@@ -2,10 +2,10 @@
 * [**New Features**](https://github.com/andreakarasho/ClassicUO/wiki/New-Features)
   * [Toggle Static Objects](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects)
   * [Anchor System](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System)
-* [**Help**](https://github.com/andreakarasho/ClassicUO/wiki/Help)
+* **Help**
   * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
   * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
-* [**Options Menu**](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu)
+* **Options Menu**
   * [General](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-General)
   * [Sounds](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Sounds)
   * [Video](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Video)
