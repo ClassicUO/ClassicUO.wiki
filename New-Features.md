@@ -8,5 +8,7 @@ New Features
 * Static and Tile Fields
 * Show mobile HP
 * [Anchored spell and status bars](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System)
-* New gump style
-* Stylized game elements
+* New Counter Bar System
+* Activated Chat System
+* New Gump Style
+* Stylized Game Elements
