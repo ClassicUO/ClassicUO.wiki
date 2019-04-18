@@ -109,7 +109,7 @@ You can simply copy your Razor profiles folder to your desktop, and then paste i
 <details>
 <summary>How do I get Organizer, Buy, and Restock Agents to work in Razor?</summary>
 
-### Open your ClasicUO.exe.Config file with any text editor and add the following into the <appSettings> section.
+### Open your ClasicUO.exe.Config file with any text editor and add the following into the `<appSettings>` section.
 You can adjust the numerical values to however many of each agent type you'd like to show up in Razor.​
 
 ```XML
@@ -119,6 +119,8 @@ You can adjust the numerical values to however many of each agent type you'd lik
 
 <add key="MaxRestockAgents" value="10"/> 
 ```
+
+
 ***
 </details>
 
