@@ -39,8 +39,7 @@ _NOTE: Running it as admin is the preferred start up method.​_
 ## Running ClassicUO on MacOS
 1. Download the UO client for whichever shard you play on, and extract/install.
 2. Download ClassicUO following the steps above.
-3. Download mono 5.18.1.0 from [this link](https://www.mono-project.com/download/stable/#download-mac) and install
-4. Open a terminal window and type in: `mono /path/to/ClassicUO.exe` to run ClassicUO.
+3. Run ClassicUO (NOT .exe!)
 
 _Note: Razor currently **will not** work on MacOS with mono.  Some other features may not work entirely with MacOS._
 
