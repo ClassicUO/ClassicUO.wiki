@@ -44,7 +44,20 @@ _NOTE: Running it as admin is the preferred start up method.​_
 _Note: Razor currently **will not** work on MacOS with mono.  Some other features may not work entirely with MacOS._
 
 ## Installing Dev Builds
-ClassicUO now uses Appveyor to build the dev branch for people that want to test the latest features and bug fixes without compiling themselves.  You can find the Appveyor dev build on Github [here](https://github.com/andreakarasho/ClassicUO/releases/tag/ClassicUO-dev-preview).  This build is ran every time a commit is made to the dev branch, so it should be the most up to date build possible.
+ClassicUO now uses Appveyor to build the dev branch for people that want to test the latest features and bug fixes without compiling themselves.  This is the *MOST UP TO DATE* version of ClassicUO (can be unstable), but is the best way to give updated feedback to the dev team. 
+
+Quick was kind enough to create a Powershell script to make installed the latest dev preview of both ClassicUO and Razor as simple as possible.
+
+1) Open Windows Explorer, create a new folder for you install (ie: C:\ClassicUO)
+2) Open a PowerShell prompt to that folder (from Explorer, hold down-shift and right click and use "Open PowerShell window here") and execute the following command:
+```
+Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString(
+'https://raw.githubusercontent.com/markdwags/Razor/master/InstallClassicUOAndRazor-NoDefaults.ps1'))
+```
+3) If this is your first time installing ClassicUO with Razor, you will be prompted to enter some ClassicUO configuration values
+4) (Optional) Copy your existing Razor Profiles & Macros folders to the new location, also copy over counters.xml
+
+If you just want to install the latest ClassicUO dev preview you can find the Appveyor dev build on Github [here](https://github.com/andreakarasho/ClassicUO/releases/tag/ClassicUO-dev-preview).  This build is ran every time a commit is made to the dev branch, so it should be the most up to date build possible.
 
 You can extract the .zip into any folder and run like you would a normal build of ClassicUO.  When a new build comes out, just copy the files over your existing dev build.
 
