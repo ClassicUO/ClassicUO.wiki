@@ -43,7 +43,7 @@ _NOTE: Running it as admin is the preferred start up method.​_
 
 _Note: Razor currently **will not** work on MacOS with mono.  Some other features may not work entirely with MacOS._
 
-## Installing Dev Builds
+## Installing Developer Builds
 ClassicUO now uses Appveyor to build the dev branch for people that want to test the latest features and bug fixes without compiling themselves.  This is the *MOST UP TO DATE* version of ClassicUO (can be unstable), but is the best way to give updated feedback to the dev team. 
 
 [Quick](https://github.com/markdwags) was kind enough to create a Powershell script to make installed the latest dev preview of both ClassicUO and Razor as simple as possible.
@@ -56,6 +56,8 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.We
 ```
 3) If this is your first time installing ClassicUO with Razor, you will be prompted to enter some ClassicUO configuration values
 4) (Optional) Copy your existing Razor Profiles & Macros folders to the new location, also copy over counters.xml
+
+***
 
 If you just want to install the latest ClassicUO dev preview you can find the Appveyor dev build on Github [here](https://github.com/andreakarasho/ClassicUO/releases/tag/ClassicUO-dev-preview).  This build is ran every time a commit is made to the dev branch, so it should be the most up to date build possible.
 
