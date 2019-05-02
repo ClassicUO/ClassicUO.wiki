@@ -36,12 +36,16 @@
 
 _NOTE: Running it as admin is the preferred start up method.​_
 
+***
+
 ## Running ClassicUO on MacOS
 1. Download the UO client for whichever shard you play on, and extract/install.
 2. Download ClassicUO following the steps above.
 3. Run ClassicUO (NOT .exe!)
 
 _Note: Razor currently **will not** work on MacOS with mono.  Some other features may not work entirely with MacOS._
+
+***
 
 ## Installing Developer Builds
 ClassicUO now uses Appveyor to build the dev branch for people that want to test the latest features and bug fixes without compiling themselves.  This is the *MOST UP TO DATE* version of ClassicUO (can be unstable), but is the best way to give updated feedback to the dev team. 
