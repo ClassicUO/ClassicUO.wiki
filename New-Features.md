@@ -12,3 +12,4 @@ New Features
 * Activated Chat System
 * New Gump Style
 * Stylized Game Elements
+* Notoriety Hue Auroras 
