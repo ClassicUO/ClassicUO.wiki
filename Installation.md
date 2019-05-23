@@ -39,7 +39,7 @@ _NOTE: Running it as admin is the preferred start up method.​_
 ***
 
 ## Running ClassicUO on MacOS
-1. Download the UO client for whichever shard you play on, and extract/install.
+1. Download the UO client for whichever shard you play on, and extract/install.  This will provide you with all the game files and maps.
 2. Download ClassicUO following the steps above.
 3. Run ClassicUO (NOT .exe!)
 
