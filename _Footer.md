@@ -2,7 +2,7 @@ Please support the developers and thank them for their tireless work, that they 
 
 A BIG thanks goes out to _KaRaShO'_ and _Jaedan_ for spearheading this project.
 
-The development team of _Applejuice_, _Degelo_, _Floyd_, _Fwiffo_, _Lux_, _Scotty_, _zolter_.
+The development team of _Applejuice_, _Degelo_, _Floyd_, _Fwiffo_, _Lux_, _Scotty_, _zolter_, _DarkLotus_.
 
 The consultant team of _DreadLordChase_, _JimmyTheHand_, _Punkte_, _Quick_, _Vospire_.
 
