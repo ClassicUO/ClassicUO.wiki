@@ -17,5 +17,6 @@
 Counters can be set up horizontally or vertically.  You can also use multiple columns or rows to create a full grid.
 
 ![](https://i.postimg.cc/QxPZS7sv/counters-h.png)
+
 ![](https://i.postimg.cc/FHL56KHz/counters-v.png)
 ![](https://i.postimg.cc/mrZ53ZJt/counters-g.png) 
