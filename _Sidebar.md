@@ -15,6 +15,7 @@
   * [Speech](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Speech)
   * [Combat](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Combat)
   * [Counters](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
+  * [Experimental](https://github.com/andreakarasho/ClassicUO/wiki/Option-Menu:-Experimental)
 
 [![**Donate**](https://img.shields.io/badge/paypal-donate-yellow.svg)](https://www.paypal.me/muskara) 
 
