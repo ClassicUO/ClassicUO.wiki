@@ -16,3 +16,4 @@ New Features
 * Drag-Select Health Bars
 * Built in Grid Looting
 * Increased Shop Gump Size
+* New Built in Macro Hotkeys
