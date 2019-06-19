@@ -27,7 +27,7 @@
 
 **Shadows**: Shows shadows on the ground
 
-**-Aura under feet*: Show a hue of notoriety under a players feet. Can be set to [None], War Mode], [Ctrl + Shift], or [Always]
+**-Aura under feet**: Show a hue of notoriety under a players feet. Can be set to [None], War Mode], [Ctrl + Shift], or [Always]
 
 **Aura on mouse target**: Shows a hue of notoriety behind the mouse cursor for the target
 
