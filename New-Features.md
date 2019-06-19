@@ -2,14 +2,17 @@ New Features
 
 * Increased FPS, scalable up to 250 FPS
 * Enhanced in game hotkey/macro system
-* Zoom game window size
+* Zoom game window size with xBR rendering
 * [Toggle Static Objects (tree hack, etc)](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects)
 * Highlight mobiles based on status (poison, paralyzed, etc)
 * Static and Tile Fields
-* Show mobile HP
+* Show mobile HP (Percentage or Line)
 * [Anchored spell and status bars](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System)
-* New Counter Bar System
+* [New Counter Bar System](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
 * Activated Chat System
-* New Gump Style
+* New Gump Styles
 * Stylized Game Elements
-* Notoriety Hue Auroras 
+* Notoriety Hue Aura
+* Drag-Select Health Bars
+* Built in Grid Looting
+* Increased Shop Gump Size
