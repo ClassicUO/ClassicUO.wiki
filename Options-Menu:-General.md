@@ -45,3 +45,5 @@
 **Close healthbar gump when**: Allows you to enable the health bars to close [Never] [Mobile not exist] [Mobile is dead]
 
 **Fields**: Control how fields look.  [Normal] [Static] [Tiles]
+
+**Shop Gump Size (multiple of 60)**: Increases the length of the NPC vendor gump
