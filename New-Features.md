@@ -13,6 +13,7 @@ New Features
 * New Gump Styles
 * Stylized Game Elements
 * Notoriety Hue Aura
+* Ctrl + Shift Filtering
 * Drag-Select Health Bars
 * Built in Grid Looting
 * Increased Shop Gump Size
