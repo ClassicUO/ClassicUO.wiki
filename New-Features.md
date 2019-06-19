@@ -17,3 +17,4 @@ New Features
 * Built in Grid Looting
 * Increased Shop Gump Size
 * New Built in Macro Hotkeys
+* Keyboard Movement
