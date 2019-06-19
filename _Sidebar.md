@@ -2,6 +2,7 @@
 * [**New Features**](https://github.com/andreakarasho/ClassicUO/wiki/New-Features)
   * [Toggle Static Objects](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects)
   * [Anchor System](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System)
+  * [In Game Counters](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
 * **Help**
   * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
   * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
