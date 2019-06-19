@@ -1,4 +1,4 @@
-![General Page 1](https://i.postimg.cc/WzMSYwyk/General-1.png)
+![General Page 1](https://i.postimg.cc/d1nzCk4H/General-1.png)
 
 **FPS**: Sets your games Frames per Second.  More frames = smoother game play.  120-160 is a good range.
 
@@ -10,19 +10,27 @@
 
 **Always run**: Makes your character always run.
 
-**Preload maps**: 
-
 **Disable the Menu Bar**: Disables the menu bar at the top of your game screen
 
 **Hold down TAB key for combat**: Disable to toggle war mode on and off with a single press of TAB
 
-**Show HP**: Allows you to show HP above mobiles as a [Percentage] a [Line] or [Both]
+**Hold ALT key + right click to close Anchored gumps**: Option to enable [anchored](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System) gumps
 
-**Close healthbar gump when**: Allows you to enable the health bars to close [Never] [Mobile not exist] [Mobile is dead]
+**Highlight by state (poisoned, yellow hits, paralyzed)**:: Will highlight a mob to a bright color based on the status 
 
-**Mobiles status Highlighted by state**:: Will highlight a mob to a bright color based on the status (poisoned, yellow hits, paralysed)
+**No color for object out of range**: Turns the edges of the screen gray to show which tiles are not in range
 
-![General Page 2](https://i.postimg.cc/wxJWB9Bj/General-2.png)
+**Use standard skill gump**: Changes the skill gump to the scroll style
+
+**Show incoming new mobiles**
+
+**Show incoming new corpses**
+
+**Grid Loot**: Options to select [None], [Grid Only], or [Both].  Will bring up a grid of corpse loot for one click looting.
+
+**Circle of Transparency**: Adds a transparent around your character to see things behind walls or static objects.
+
+![General Page 2](https://i.postimg.cc/wv9C3ccR/General-2.png)
 
 [**Hide roofs**](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects#hide-roof-tiles): Hides all static roof tiles
 
@@ -32,8 +40,8 @@
 
 [**Marking cave tiles**](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects#mark-cave-tiles): Overlays a grid on cave tiles. Useful for mining ore colors.
 
+**Show HP**: Allows you to show HP above mobiles as a [Percentage] a [Line] or [Both]
+
+**Close healthbar gump when**: Allows you to enable the health bars to close [Never] [Mobile not exist] [Mobile is dead]
+
 **Fields**: Control how fields look.  [Normal] [Static] [Tiles]
-
-**No color for object out of range**: Gray's out the edge of your screen if it is larger than the server render range.
-
-**Circle of Transparency**: Adds a transparent around your character to see things behind walls or static objects.
