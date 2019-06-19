@@ -1,4 +1,6 @@
-![Video](https://i.postimg.cc/vH7QD82s/Video.png)
+![Video](https://i.postimg.cc/yxd2y1GV/Video.png)
+
+**Debugging mode:**  Highlights boxes and labels with a green boarder.
 
 **Always use fullsize game window:** Adjusts the size of the play window to take up your full screen (no black area), but doesn't make the client fullscreen.
 
@@ -14,7 +16,6 @@
 
 **Restore scale after unpress Ctrl:** Resets to the default zoom level when you release the ctrl button.
 
-**Debugging mode:**  Highlights boxes and labels with a green boarder.
 
 **Enable Death Screen:** Enables the black screen with "You have died".
 
@@ -23,3 +24,11 @@
 **Status gump type:** Select "Old", "Modern", or "Outlands" depending on the server version
 
 **Light level:** Check this to enable adjustable light levels.  Slider to increase or decrease set light level.
+
+**Shadows**: Shows shadows on the ground
+
+**-Aura under feet*: Show a hue of notoriety under a players feet. Can be set to [None], War Mode], [Ctrl + Shift], or [Always]
+
+**Aura on mouse target**: Shows a hue of notoriety behind the mouse cursor for the target
+
+**Use xBR effect [BETA]**: Cleans up graphics when zoomed in
