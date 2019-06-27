@@ -3,6 +3,7 @@
   * [Toggle Static Objects](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects)
   * [Anchor System](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System)
   * [In Game Counters](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
+  * [Activated Chat System](https://github.com/andreakarasho/ClassicUO/wiki/Activated-Chat-System)
 * **Help**
   * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
   * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
