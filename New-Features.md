@@ -9,7 +9,7 @@ New Features
 * Show mobile HP (Percentage or Line)
 * [Anchored spell and status bars](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System)
 * [New Counter Bar System](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
-* Activated Chat System
+* [Activated Chat System](https://github.com/andreakarasho/ClassicUO/wiki/Activated-Chat-System)
 * New Gump Styles
 * Stylized Game Elements
 * Notoriety Hue Aura
