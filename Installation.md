@@ -61,7 +61,7 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.We
 3) If this is your first time installing ClassicUO with Razor, you will be prompted to enter some ClassicUO configuration values
 4) (Optional) Copy your existing Razor Profiles & Macros folders to the new location, also copy over counters.xml
 
-<div style="width:100%;height:0px;position:relative;padding-bottom:62.500%;"><iframe src="https://streamable.com/s/fm7k8/xlljbp" frameborder="0" width="100%" height="100%" allowfullscreen style="width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;"></iframe></div>
+<iframe src="https://streamable.com/s/fm7k8/xlljbp" frameborder="0" width="100%" height="100%" allowfullscreen style="width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;"></iframe>
 
 ***
 
