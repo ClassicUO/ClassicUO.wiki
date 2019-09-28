@@ -4,6 +4,7 @@
   * [Anchor System](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System)
   * [In Game Counters](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
   * [Activated Chat System](https://github.com/andreakarasho/ClassicUO/wiki/Activated-Chat-System)
+  * [Container Gump Scaling](https://github.com/andreakarasho/ClassicUO/wiki/Container-Gump-Scaling)
 * **Help**
   * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
   * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
