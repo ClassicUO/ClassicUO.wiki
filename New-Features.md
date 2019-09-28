@@ -12,7 +12,7 @@ New Features
 * [New Counter Bar System](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
 * [Activated Chat System](https://github.com/andreakarasho/ClassicUO/wiki/Activated-Chat-System)
 * New Gump Styles
-* Container Gump Scaling
+* [Container Gump Scaling](https://github.com/andreakarasho/ClassicUO/wiki/Container-Gump-Scaling)
 * Stylized Game Elements
 * Notoriety Hue Aura
 * Ctrl + Shift Filtering
