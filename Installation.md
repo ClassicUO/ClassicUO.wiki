@@ -47,6 +47,20 @@ _Note: Razor currently **will not** work on MacOS with mono.  Some other feature
 
 ***
 
+## Using Multiple Connection Profiles
+
+ClassicUO now has the ability to use different `settings.json` files when starting ClassicUO.exe with the `-settings <filepath>` option.
+
+To utilize this new change just start ClassicUO (or create a shortcut) with the settings option and filepath of your settings file, for example:
+
+`ClassicUO.exe -settings "C:\Users\username\path\to\settings_1.json"`
+
+Or if you're running it via mono on macOS or Linux:
+
+`./ClassicUO-mono.sh -settings "/Users/username/path/to/settings_1.json"`
+
+***
+
 ## Installing Developer Builds
 ClassicUO now uses Appveyor to build the dev branch for people that want to test the latest features and bug fixes without compiling themselves.  This is the *MOST UP TO DATE* version of ClassicUO (can be unstable), but is the best way to give updated feedback to the dev team. 
 
