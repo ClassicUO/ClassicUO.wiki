@@ -2,6 +2,7 @@ New Features
 
 * Increased FPS, scalable up to 250 FPS
 * Enhanced in game hotkey/macro system
+* Macro Buttons
 * Keyboard Movement
 * Full screen game window
 * Borderless game window
