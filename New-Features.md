@@ -2,6 +2,9 @@ New Features
 
 * Increased FPS, scalable up to 250 FPS
 * Enhanced in game hotkey/macro system
+* Keyboard Movement
+* Full screen game window
+* Borderless game window
 * Zoom game window size with xBR rendering
 * [Toggle Static Objects (tree hack, etc)](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects)
 * Highlight mobiles based on status (poison, paralyzed, etc)
@@ -15,9 +18,10 @@ New Features
 * [Container Gump Scaling](https://github.com/andreakarasho/ClassicUO/wiki/Container-Gump-Scaling)
 * Stylized Game Elements
 * Notoriety Hue Aura
+* Minimal health bars
 * Ctrl + Shift Filtering
 * Drag-Select Health Bars
 * Built in Grid Looting
 * Increased Shop Gump Size
-* New Built in Macro Hotkeys
-* Keyboard Movement
+* Party accept gump
+
