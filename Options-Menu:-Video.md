@@ -1,5 +1,3 @@
-![Video](https://i.postimg.cc/yxd2y1GV/Video.png)
-
 **Debugging mode:**  Highlights boxes and labels with a green boarder.
 
 **Borderless window**: Removes Windows borders
