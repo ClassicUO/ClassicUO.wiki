@@ -8,8 +8,10 @@
 
 **+ Add item**: Adds an info bar field.
 
-<details open>
+<details>
 <summary>Info Bar Fields</summary>
+
+```
 HP
 Mana
 Stamina
@@ -34,5 +36,6 @@ DamageChanceInc
 SwingSpeedInc
 StatsCap
 NameNotoriety
+```
 
 </details>
