@@ -6,6 +6,10 @@
 
 **Empty Box (top):** Input hotkey to play the macro.  When keys are inputted, a checkmark or x-mark appear to confirm or clear the hotkey.  *You __must__ click confirm hotkey before saving the macro*
 
+**+ Create macro button**: Creates a draggable macro button, much like skill buttons, that can be clicked to play the macro/hotkey.
+
+**Add / Remove**: Add or remove drop down boxes.
+
 **Dropdown Box:** Select the action of your macro.  Default UO actions are available. 
 <details>
 <summary>Drop down actions</summary>
@@ -65,11 +69,23 @@ AttackSelectedTarget
 UseSelectedTarget
 CurrentTarget
 TargetSystemOnOff
-ToggleBuiconWindow
+ToggleBuffIconGump
 BandageSelf
 BandageTarget
 ToggleGargoyleFly
 DefaultScale
+ToggleChatVisibility
+MovePlayer
+Aura
+AuraOnOff
+Grab
+SetGrabBag
+NamesOnOff
+UseItemInHand
+UsePotion
+CloseAllHealthBars
+RazorMacro
+
 ```
 
 </details>
