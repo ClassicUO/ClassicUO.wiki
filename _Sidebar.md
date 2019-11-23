@@ -18,7 +18,7 @@
   * [Combat](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Combat)
   * [Counters](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
   * [Experimental](https://github.com/andreakarasho/ClassicUO/wiki/Option-Menu:-Experimental)
-  * [Info Bar]{https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Info-Bar)
+  * [Info Bar](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Info-Bar)
   * [Containers](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Containers)
 
 [![**Donate**](https://img.shields.io/badge/paypal-donate-yellow.svg)](https://www.paypal.me/muskara) 
