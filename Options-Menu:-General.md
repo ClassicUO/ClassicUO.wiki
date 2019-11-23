@@ -47,8 +47,7 @@
 [**Marking cave tiles**](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects#mark-cave-tiles): Overlays a grid on cave tiles. Useful for mining ore colors.
 
 **Show HP**: Allows you to show HP above mobiles as a [Percentage] a [Line] or [Both]
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**mode**: [Always], [Less than 100%], [Smart]
+**mode**: [Always], [Less than 100%], [Smart]
 
 **Close healthbar gump when**: Allows you to enable the health bars to close [Never] [Mobile not exist] [Mobile is dead]
 
