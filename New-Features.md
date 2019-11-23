@@ -25,4 +25,4 @@ New Features
 * Built in Grid Looting
 * Increased Shop Gump Size
 * Party accept gump
-
+* New World Map
