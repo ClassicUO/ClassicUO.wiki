@@ -24,5 +24,5 @@ New Features
 * Drag-Select Health Bars
 * Built in Grid Looting
 * Increased Shop Gump Size
-* Party accept gump
+* [Party Invite Gump](https://github.com/andreakarasho/ClassicUO/wiki/Party-Invite-Gump)
 * New World Map
