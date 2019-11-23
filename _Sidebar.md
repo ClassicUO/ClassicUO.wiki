@@ -5,6 +5,7 @@
   * [In Game Counters](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
   * [Activated Chat System](https://github.com/andreakarasho/ClassicUO/wiki/Activated-Chat-System)
   * [Container Gump Scaling](https://github.com/andreakarasho/ClassicUO/wiki/Container-Gump-Scaling)
+  * [Custom Info Bar](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Info-Bar)
 * **Help**
   * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
   * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
