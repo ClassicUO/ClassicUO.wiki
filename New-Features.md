@@ -11,7 +11,7 @@ New Features
 * Highlight mobiles based on status (poison, paralyzed, etc)
 * Static and Tile Fields
 * Show mobile HP (Percentage or Line)
-* Info Bar
+* [Info Bar](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Info-Bar)
 * [Anchored spell and status bars](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System)
 * [New Counter Bar System](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Counters)
 * [Activated Chat System](https://github.com/andreakarasho/ClassicUO/wiki/Activated-Chat-System)
