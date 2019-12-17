@@ -25,6 +25,8 @@
 
 [![**Donate**](https://img.shields.io/badge/paypal-donate-yellow.svg)](https://www.paypal.me/muskara) 
 
+[![Patreon](https://raw.githubusercontent.com/wiki/ocornut/imgui/web/patreon_02.png)](http://www.patreon.com/classicuo)
+
 <a href="https://discord.gg/VdyCpjQ">
         <img src="https://img.shields.io/discord/458277173208547350.svg?logo=discord"
             alt="Discord"></a> 
