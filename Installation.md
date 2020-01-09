@@ -59,6 +59,72 @@ Or if you're running it via mono on macOS or Linux:
 
 `./ClassicUO-mono.sh -settings "/Users/username/path/to/settings_1.json"`
 
+More commands have been added to specify arguments for launch. 
+
+<details>
+<summary>Coming Soon...</summary>
+
+settings
+
+minimized
+
+littlewindow
+
+skipupdate
+
+username
+
+password
+
+password_enc // Non-standard setting, similar to `password` but for already encrypted password
+
+ip
+
+port
+
+ultimaonlinedirectory
+uopath
+   Settings.GlobalSettings.UltimaOnlineDirectory   // Required
+
+clientversion
+   Settings.GlobalSettings.ClientVersion   // Required
+
+lastcharactername
+lastcharname
+
+lastservernum
+   Settings.GlobalSettings.LastServerNum  ushort.Parse();
+
+fps
+
+debug
+
+profiler
+
+saveaccount
+
+autologin
+
+reconnect
+
+reconnect_time
+ 
+login_music
+music
+
+login_music_volume
+music_volume
+
+shard_type
+shard
+
+fixed_time_step
+
+skiploginscreen
+
+plugins
+</details>
+
 ***
 
 ## Installing Developer Builds
