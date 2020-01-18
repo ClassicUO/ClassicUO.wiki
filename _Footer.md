@@ -2,8 +2,8 @@ Please support the developers and thank them for their tireless work, that they 
 
 A BIG thanks goes out to _KaRaShO'_ and _Jaedan_ for spearheading this project.
 
-The development team of _Applejuice_, _Degelo_, _Floyd_, _Fwiffo_, _Lux_, _Scotty_, _zolter_, _DarkLotus_.
+The development team of _dissident_, _Fwiffo_, _roxya_, and _Stalli_.
 
-The consultant team of _DreadLordChase_, _JimmyTheHand_, _Punkte_, _Quick_, _Vospire_.
+The consultant team of _Degelo_, _DarkLotus_, _DreadLordChase_, _JimmyTheHand_, _Punkte_, _Quick_, _Vospire_.
 
 And everyone else that has tested, submitted commits, commented, or brainstormed to move this project forward.
