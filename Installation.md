@@ -59,70 +59,71 @@ Or if you're running it via mono on macOS or Linux:
 
 `./ClassicUO-mono.sh -settings "/Users/username/path/to/settings_1.json"`
 
-More commands have been added to specify arguments for launch. 
+## Launch Arguments
+
+On top of the `-settings` argument, there are a multitude of other commands you can launch a shortcut with.  You can find them all below with a brief explanation. 
 
 <details>
-<summary>Coming Soon...</summary>
+<summary>Argument Explanations</summary>
 
-settings
+`settings`: launches with a specified settings.json file
 
-minimized
+`minimized`: lauches CUO minimized
 
-littlewindow
+`littlewindow`: lauches CUO in a smaller window
 
-skipupdate
+`skipupdate`: forces CUO to skip the auto-update 
 
-username
+`username`: appends your username into the client
 
-password
+`password`: appends your password into the client
 
-password_enc // Non-standard setting, similar to `password` but for already encrypted password
+`password_enc`: *Non-standard setting* Similar to `password` but for already encrypted passwords
 
-ip
+`ip`: specify the shard IP to connect to
 
-port
+`port`: specify the shard port to connect to
 
-ultimaonlinedirectory
-uopath
-   Settings.GlobalSettings.UltimaOnlineDirectory   // Required
+`ultimaonlinedirectory` or `uopath`: *required argument* sets the UO file path
 
-clientversion
-   Settings.GlobalSettings.ClientVersion   // Required
+`clientversion`: *required argument* sets the UO client version
 
-lastcharactername
-lastcharname
+`lastcharactername` or `lastcharname`: auto logs in the last character
 
-lastservernum
+`lastservernum`
    Settings.GlobalSettings.LastServerNum  ushort.Parse();
 
-fps
+`fps`: sets the FPS limit for the client
 
-debug
+`debug`: launches the client with debug mode on
 
-profiler
+`profiler`
 
-saveaccount
+`saveaccount`: option to save your account info
 
-autologin
+`autologin`: auto logs into your account
 
-reconnect
+`reconnect`
 
-reconnect_time
+`reconnect_time`
  
-login_music
-music
+`login_music`: sets login music on or off
 
-login_music_volume
-music_volume
+`music`: sets music to on or off
 
-shard_type
-shard
+`login_music_volume`: sets the volume of the login music
 
-fixed_time_step
+`music_volume`: sets the volume of the music
 
-skiploginscreen
+`shard_type`: 
 
-plugins
+`shard`:
+
+`fixed_time_step`
+
+`skiploginscreen`: skips the login screen
+
+`plugins`: define your plugin path
 </details>
 
 ***
