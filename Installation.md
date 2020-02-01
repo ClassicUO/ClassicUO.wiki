@@ -68,11 +68,7 @@ On top of the `-settings` argument, there are a multitude of other commands you 
 
 `settings`: launches with a specified settings.json file
 
-`minimized`: lauches CUO minimized
-
-`littlewindow`: lauches CUO in a smaller window
-
-`skipupdate`: forces CUO to skip the auto-update 
+`skipupdate`: forces CUO to skip the auto-update [DEV-BRANCH-ONLY] 
 
 `username`: appends your username into the client
 
@@ -86,26 +82,25 @@ On top of the `-settings` argument, there are a multitude of other commands you 
 
 `ultimaonlinedirectory` or `uopath`: *required argument* sets the UO file path
 
-`clientversion`: *required argument* sets the UO client version
+`clientversion`: sets the UO client version. If empty, CUO will try to get the right version from client.exe
 
-`lastcharactername` or `lastcharname`: auto logs in the last character
+`lastcharactername` or `lastcharname`: auto logs in the last character (case sensitive)
 
-`lastservernum`
-   Settings.GlobalSettings.LastServerNum  ushort.Parse();
-
-`fps`: sets the FPS limit for the client
+`lastservernum`: server index to connect [min: 1, max: N/A]
+   
+`fps`: sets the FPS limit for the client [min: 15, max: 250]
 
 `debug`: launches the client with debug mode on
 
-`profiler`
+`profiler`: calculates the times spent in Draw/Update methods. It is a debug stuff.
 
 `saveaccount`: option to save your account info
 
 `autologin`: auto logs into your account
 
-`reconnect`
+`reconnect`: if you lose connection, CUO will try to reconnect
 
-`reconnect_time`
+`reconnect_time`: time between reconnection in milliseconds
  
 `login_music`: sets login music on or off
 
@@ -115,11 +110,7 @@ On top of the `-settings` argument, there are a multitude of other commands you 
 
 `music_volume`: sets the volume of the music
 
-`shard_type`: 
-
-`shard`:
-
-`fixed_time_step`
+`shard_type` or `shard`: this option will setup the statusbar pic. [0 = normal, 1 = old, 2 = Outlands]
 
 `skiploginscreen`: skips the login screen
 
