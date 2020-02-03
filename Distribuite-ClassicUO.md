@@ -5,21 +5,21 @@ Why?
 
 The main reason is the difficulty level to read/write a JSON file for the end user, secondly this file was a quick way FOR ME to try different server configurations. So basically it is a debug stuff.
 
-### How can i run ClassicUO if you drop the settings.json?
+## How can i run ClassicUO if you drop the settings.json?
 This is what ClassicUO NEEDS to run.
 You can add other args. Read this to figure out what you can use.
 
 **`ClassicUO.exe   -uopath "ULTIMA//ONLINE//PATH"  -clientversion "0.0.0.0" -ip "SERVER_ADDRESS" -port PORT_NUMBER`**
 
 
-### ClassicUO and client.exe at the same folder level
+## ClassicUO and client.exe at the same folder level
 First of all ClassicUO 0.1.3.0 now can be placed into the UO directory and if you will run it without any settings.json or args, the game will search the required uo files from this folder and the version will be automatically taken from the original client.exe.
 But we are missing something really important: server address!
 So we need to tell to ClassicUO where we want to login.
 
 **`ClassicUO.exe   -ip "SERVER_ADDRESS"  -port PORT_NUMBER`**
 
-### Run ClassicUO from your custom launcher
+## Run ClassicUO from your custom launcher
 This is C# code, but i think it is easy to understand if you don't know C#.
 
 ```csharp
