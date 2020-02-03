@@ -1,5 +1,5 @@
 ## Introduction
-Probably i'll drop the support for the famous and hated `settings.json` file.
+Probably i'll drop the support for the famous and hated `settings.json` file from the next officiale release [0.1.4.0]
 
 Why? 
 
