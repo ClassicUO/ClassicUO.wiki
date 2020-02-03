@@ -1,1 +1,49 @@
-c
+`settings`: launches with a specified settings.json file
+
+`skipupdate`: forces CUO to skip the auto-update [DEV-BRANCH-ONLY] 
+
+`username`: appends your username into the client
+
+`password`: appends your password into the client
+
+`password_enc`: *Non-standard setting* Similar to `password` but for already encrypted passwords
+
+`ip`: specify the shard IP to connect to
+
+`port`: specify the shard port to connect to
+
+`ultimaonlinedirectory` or `uopath`: *required argument* sets the UO file path
+
+`clientversion`: sets the UO client version. If empty, CUO will try to get the right version from client.exe
+
+`lastcharactername` or `lastcharname`: auto logs in the last character (case sensitive)
+
+`lastservernum`: server index to connect [min: 1, max: N/A]
+   
+`fps`: sets the FPS limit for the client [min: 15, max: 250]
+
+`debug`: launches the client with debug mode on
+
+`profiler`: calculates the times spent in Draw/Update methods. It is a debug stuff.
+
+`saveaccount`: option to save your account info
+
+`autologin`: auto logs into your account
+
+`reconnect`: if you lose connection, CUO will try to reconnect
+
+`reconnect_time`: time between reconnection in milliseconds
+ 
+`login_music`: sets login music on or off
+
+`music`: sets music to on or off
+
+`login_music_volume`: sets the volume of the login music
+
+`music_volume`: sets the volume of the music
+
+`shard_type` or `shard`: this option will setup the statusbar pic. [0 = normal, 1 = old, 2 = Outlands]
+
+`skiploginscreen`: skips the login screen
+
+`plugins`: define your plugin path
