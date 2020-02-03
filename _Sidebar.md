@@ -10,6 +10,7 @@
 * **Help**
   * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
   * [Distribuite ClassicUO](https://github.com/andreakarasho/ClassicUO/wiki/Distribuite-ClassicUO)
+  * [Launch Args](https://github.com/andreakarasho/ClassicUO/wiki/Launch-Arguments)
   * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
 * **Options Menu**
   * [General](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-General)
