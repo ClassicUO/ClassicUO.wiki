@@ -1,4 +1,9 @@
 * [**Home**](https://github.com/andreakarasho/ClassicUO/wiki)
+* **Starting guide**
+  * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
+  * [Distribuite ClassicUO](https://github.com/andreakarasho/ClassicUO/wiki/Distribuite-ClassicUO)
+  * [Launch Args](https://github.com/andreakarasho/ClassicUO/wiki/Launch-Arguments)
+  * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
 * [**New Features**](https://github.com/andreakarasho/ClassicUO/wiki/New-Features)
   * [Toggle Static Objects](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects)
   * [Anchor System](https://github.com/andreakarasho/ClassicUO/wiki/Anchor-System)
@@ -7,11 +12,6 @@
   * [Container Gump Scaling](https://github.com/andreakarasho/ClassicUO/wiki/Container-Gump-Scaling)
   * [Custom Info Bar](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Info-Bar)
   * [Party Invite Gump](https://github.com/andreakarasho/ClassicUO/wiki/Party-Invite-Gump)
-* **Help**
-  * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
-  * [Distribuite ClassicUO](https://github.com/andreakarasho/ClassicUO/wiki/Distribuite-ClassicUO)
-  * [Launch Args](https://github.com/andreakarasho/ClassicUO/wiki/Launch-Arguments)
-  * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
 * **Options Menu**
   * [General](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-General)
   * [Sounds](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Sounds)
