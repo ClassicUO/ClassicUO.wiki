@@ -9,7 +9,7 @@
   * [Party Invite Gump](https://github.com/andreakarasho/ClassicUO/wiki/Party-Invite-Gump)
 * **Help**
   * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
-  * [Distribuite ClassicUO] (https://github.com/andreakarasho/ClassicUO/wiki/Distribuite-ClassicUO)
+  * [Distribuite ClassicUO](https://github.com/andreakarasho/ClassicUO/wiki/Distribuite-ClassicUO)
   * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
 * **Options Menu**
   * [General](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-General)
