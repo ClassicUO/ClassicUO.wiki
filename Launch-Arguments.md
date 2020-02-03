@@ -46,4 +46,4 @@
 
 `skiploginscreen`: skips the login screen
 
-`plugins`: define your plugin path
+`plugins`: define your plugin path like `-plugins "./folder/plugin.dll,./folder2/plugin2.dll"`
