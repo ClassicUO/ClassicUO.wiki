@@ -5,7 +5,7 @@ Why?
 
 The main reason is the difficulty level to read/write a JSON file for the end user, secondly this file was a quick way FOR ME to try different server configurations. So basically it is a debug stuff.
 
-## How can i run ClassicUO if you drop the settings.json?
+## How can i make my users to run ClassicUO if you drop the settings.json?
 This is what ClassicUO NEEDS to run.
 You can add other args. Read [this one](https://github.com/andreakarasho/ClassicUO/wiki/Launch-Arguments) to get others arguments.
 
