@@ -34,4 +34,5 @@ For example:
 `1025,2702,0,Public Moongate,MOONGATEX,yellow`
 
 Would put a marker labeled `Public Moongate` with yellow text and a moongate image, at the location of 1025x2702 on the Felucca map.
+
 ![](https://i.postimg.cc/vmVLnRgY/worldmap-pubgate.png)
