@@ -9,7 +9,7 @@ There is a new World Map implemented in ClassicUO to replace the standard Radar 
 * Zoom-able
 * Shows Party Members
 * "Free View" - drag to see other ares of the map
-* Add Markers and Labels
+* Add Markers and Labels - Currently supports UOAM and Ultima Mapper marker files, as well as CSV file(s).  Marker images can be .cur, .ico, .png, or .jpg
 
 You can toggle most of these new features by right clicking the World Map.
 
@@ -17,5 +17,16 @@ You can toggle most of these new features by right clicking the World Map.
 
 ## Adding markers to the world map.
 
-Saved
+Navigate to the `/Data/Client` folder and copy in the marker files (UOAM, UM, or CSV).  Create a `MapIcons` folder, if one doesn't already exist, and place map icon files there.  Reload ClassicUO and the map should load the files.
+
+### Creating a CSV file for markers
+The CSV format for World Map markers is quite simple.  The format is
+
 `x,y,mapindex,name of marker,iconname,color`
+
+For example:
+
+`1025,2702,0,Public Moongate,MOONGATEX,yellow`
+
+Would put a marker labeled `Public Moongate` with yellow text and a moongate image, at the location of 1025x2702 on the Felucca map.
+![](https://i.postimg.cc/vmVLnRgY/worldmap-pubgate.png)
