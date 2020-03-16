@@ -19,6 +19,11 @@ You can toggle most of these new features by right clicking the World Map.
 
 Navigate to the `/Data/Client` folder and copy in the marker files (UOAM, UM, or CSV).  Create a `MapIcons` folder, if one doesn't already exist, and place map icon files there.  Reload ClassicUO and the map should load the files.
 
+### Marker Options 
+When right clicking the map for the options menu, there will also be a sub-menu for Marker Options.  This menu can be used to reload marker files, toggle markers/icons on and off, or to show/hide specific marker files.
+
+![](https://i.postimg.cc/LXVPkmHp/worldmap-markeropt.png)
+
 ### Creating a CSV file for markers
 The CSV format for World Map markers is quite simple.  The format is
 
