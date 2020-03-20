@@ -27,12 +27,12 @@ When right clicking the map for the options menu, there will also be a sub-menu 
 ### Creating a CSV file for markers
 The CSV format for World Map markers is quite simple.  The format is
 
-`x,y,mapindex,name of marker,iconname,color`
+`x,y,mapindex,name of marker,iconname,color,zoom level`
 
 For example:
 
-`1025,2702,0,Public Moongate,MOONGATEX,yellow`
+`1025,2702,0,Public Moongate,MOONGATEX,yellow,5`
 
-Would put a marker labeled `Public Moongate` with yellow text and a moongate image, at the location of 1025x2702 on the Felucca map.
+Would put a marker labeled `Public Moongate` with yellow text and a moongate image, at the location of 1025x2702 on the Felucca map.  This icon will show up between zoom levels 5-9, and become a small dot on any zoom level below 5.
 
 ![](https://i.postimg.cc/vmVLnRgY/worldmap-pubgate.png)
