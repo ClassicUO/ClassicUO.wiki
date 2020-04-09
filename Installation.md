@@ -27,8 +27,11 @@ _NOTE: Running it as admin is the preferred start up method.​_
 
 ## Running ClassicUO on MacOS
 1. Download the UO client for whichever shard you play on, and extract/install.  This will provide you with all the game files and maps.
-2. Download ClassicUO following the steps above.
-3. Run ClassicUO (NOT .exe!)
+2. Install Homebrew.  Open a terminal window and type `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
+3. Install mono.  From the terminal window run `brew install mono`
+4. Install SDL2.  From the terminal window run 'brew install sdl2_image`
+5. Download ClassicUO following the steps above. 
+6. From the terminal window run `mono ClassicUO.exe`. 
 
 _Note: Razor currently **will not** work on MacOS with mono.  Some other features may not work entirely with MacOS._
 
