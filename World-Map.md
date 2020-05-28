@@ -17,7 +17,10 @@ You can toggle most of these new features by right clicking the World Map.
 
 ## Adding markers to the world map.
 
-If your server provides marker files they are quite easy to get working with ClassicUO.  Navigate to the `/Data/Client` folder and paste your server's marker files (UOAM, UM, or CSV).  Create a `MapIcons` folder, if one doesn't already exist, and place map icon files there.  Reload ClassicUO and the map should load the files.  If your server doesn't provide the marker files, you can read [here](https://github.com/andreakarasho/ClassicUO/wiki/World-Map/_edit#creating-a-csv-file-for-markers) on how to create the files yourself.
+If your server provides marker files they are quite easy to get working with ClassicUO.  
+1. Navigate to the `/Data/Client` folder and paste your server's marker files (UOAM, UM, or CSV).  
+2. Create a `MapIcons` folder, if one doesn't already exist, and place map **icon** files there.  
+3. Reload ClassicUO and the map should load the files.  If your server doesn't provide the marker files, you can read [here](https://github.com/andreakarasho/ClassicUO/wiki/World-Map/_edit#creating-a-csv-file-for-markers) on how to create the files yourself.
 
 ### Marker Options 
 When right clicking the map for the options menu, there will also be a sub-menu for Marker Options.  This menu can be used to reload marker files, toggle markers/icons on and off, or to show/hide specific marker files.
