@@ -46,8 +46,10 @@
 
 `skiploginscreen`: skips the login screen
 
-'encryption': 0 = none, 1 = enabled [CUO will use encryption based on client version]
+`use_opengl`: force to use the OpenGL backend. Use this option if you see graphical gliches.
 
-'use_verdata': true/false. CUO will automatically figure out if client has to use verdata when this arg is set to false.
+`encryption`: 0 = none, 1 = enabled [CUO will use encryption based on client version]
+
+`use_verdata`: true/false. CUO will automatically figure out if client has to use verdata when this arg is set to false.
 
 `plugins`: define your plugin path like `-plugins "./folder/plugin.dll,./folder2/plugin2.dll"`
