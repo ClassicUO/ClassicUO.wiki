@@ -46,7 +46,7 @@
 
 `skiploginscreen`: skips the login screen
 
-`use_opengl`: force to use the OpenGL backend. Use this option if you see graphical gliches.
+`force_driver`: 0 = default, 1 = OpenGL, 2 = Vulkan
 
 `encryption`: 0 = none, 1 = enabled [CUO will use encryption based on client version]
 
