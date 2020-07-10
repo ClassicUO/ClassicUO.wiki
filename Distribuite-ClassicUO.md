@@ -18,7 +18,9 @@ So we can drop the `-uopath` and `-clientversion` args.
 
 ## Run ClassicUO from your custom launcher
 This is C# code, but i think it is easy to understand if you don't know C#.
+
 To maintain a crossplatform compatibilty, you have to maintain the struct folder that i used to release.
+
 On *nix OS you have tu run the script "ClassicUO". It will automatically download what's you need and pick the right file to launch.
 
 ```csharp
