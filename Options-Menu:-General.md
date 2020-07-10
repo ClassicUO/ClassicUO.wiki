@@ -62,6 +62,12 @@
 
 **Auto Open Corpses**: Opens any corpse within the set range from your character.
 
+**Skip empty corpses**: Does not open empty corpses.
+
+**Corpse Open Range**: Sets the range to open corpses.  _Match server reach for best performance._
+
+**Corpse Open Options**: Set to [While Targeting], [While Hidden], or [Both] to limit opening of corpses.
+
 [**Hide roofs**](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects#hide-roof-tiles): Hides all static roof tiles
 
 [**Tree to stumps**](https://github.com/andreakarasho/ClassicUO/wiki/Toggle-Static-Objects#trees-to-stumps): Turns all trees to stumps 
