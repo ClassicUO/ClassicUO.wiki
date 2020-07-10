@@ -2,7 +2,7 @@
 
 **Music**: Check this to enable game music. Use the slider to adjust the volume.
 
-*Login music**: Check this to enable login music. Use the slider to adjust the volume.
+**Login music**: Check this to enable login music. Use the slider to adjust the volume.
 
 **Play Footsteps**: Check this to enable footstep sounds
 
