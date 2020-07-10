@@ -1,5 +1,3 @@
-**Debugging mode:**  Highlights boxes and labels with a green boarder.
-
 **Borderless window**: Removes Windows borders
 
 **Always use fullsize game window:** Adjusts the size of the play window to take up your full screen (no black area), but doesn't make the client fullscreen.
@@ -10,9 +8,9 @@
 
 **Game Play Window Position:** Adjusts the location of the client window.
 
-**Enable in game zoom scaling (Crtl + Scroll):** Allows user to zoom in/out of the game play area.  Does not render objects any further than the server allows.
+**Default zoom (5 for standard zoom)**: Sets the default zoom level of the game client.
 
-**Save scale after close game:**  Saves your zoom level when closing UO.
+**Enable in game zoom scaling (Crtl + Scroll):** Allows user to zoom in/out of the game play area.  Does not render objects any further than the server allows.
 
 **Restore scale after unpress Ctrl:** Resets to the default zoom level when you release the ctrl button.
 
@@ -20,7 +18,7 @@
 
 **Black & White mode for dead player:** Enables black & white mode when your character is dead in the world.
 
-**Status gump type:** Select "Old", "Modern", or "Outlands" depending on the server version
+**Alternative lights**
 
 **Light level:** Check this to enable adjustable light levels.  Slider to increase or decrease set light level.
 
@@ -30,7 +28,7 @@
 
 **Shadows**: Shows shadows on the ground
 
-**-Aura under feet**: Show a hue of notoriety under a players feet. Can be set to [None], War Mode], [Ctrl + Shift], or [Always]
+**-Aura under feet**: Show a hue of notoriety under a players feet. Can be set to [None], [War Mode], [Ctrl + Shift], or [Always]
 
 **Custom color aura for party members**: Gives party members a custom hue for visability
 
