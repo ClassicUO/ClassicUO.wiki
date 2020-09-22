@@ -53,3 +53,5 @@
 `use_verdata`: true/false. CUO will automatically figure out if client has to use verdata when this arg is set to false.
 
 `plugins`: define your plugin path like `-plugins "./folder/plugin.dll,./folder2/plugin2.dll"`
+
+`maps_layouts`: endless maps count. format: `"width,height;width1,height1;...;widthN,heightN"`
