@@ -33,19 +33,19 @@ sealed class LaunchArguments
     // key does not need of '-'
     public void Append(string key, string value)
     {
-	_args[key] = value;
+        _args[key] = value;
     }
 
     // serialize all arguments
     public override string ToString()
     {
-	StringBuilder sb = new StringBuilder();
+        StringBuilder sb = new StringBuilder();
 
-	foreach (KeyValuePair<string, string> k in _args)
-	{
-	    sb.AppendFormat("-{0} \"{1}\"", k.Key, k.Value);
+        foreach (KeyValuePair<string, string> k in _args)
+        {
+            sb.AppendFormat("-{0} \"{1}\"", k.Key, k.Value);
             sb.Append(" ");
-	}
+        }
         return sb.ToString();
     }
 
@@ -71,9 +71,9 @@ public void LaunchClassicUO()
     string args = la.ToString();
 
     string is_unix = Environment.OSVersion.Platform != PlatformID.Win32NT &&
-                                 Environment.OSVersion.Platform != PlatformID.Win32Windows &&
-				 Environment.OSVersion.Platform != PlatformID.Win32S &&
-				 Environment.OSVersion.Platform != PlatformID.WinCE;
+                     Environment.OSVersion.Platform != PlatformID.Win32Windows &&
+                     Environment.OSVersion.Platform != PlatformID.Win32S &&
+                     Environment.OSVersion.Platform != PlatformID.WinCE;
 
     string cuo_to_run = "ClassicUO";
     if (!is_unix)
@@ -83,10 +83,10 @@ public void LaunchClassicUO()
 
     Process.Start(new ProcessStartInfo()
     {
-	WorkingDirectory = cuopath, // classicuo path
-	Arguments = args, // classicuo startup args
-	CreateNoWindow = false, // run cuo in another indipendent window
-	FileName = Path.Combine(cuopath, cuo_to_run); // classicuo path + cuo name
+        WorkingDirectory = cuopath, // classicuo path
+        Arguments = args, // classicuo startup args
+        CreateNoWindow = false, // run cuo in another indipendent window
+        FileName = Path.Combine(cuopath, cuo_to_run); // classicuo path + cuo name
     });
 }
 ```
