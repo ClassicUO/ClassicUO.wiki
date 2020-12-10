@@ -25,6 +25,7 @@
   * [Info Bar](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Info-Bar)
   * [Containers](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Containers)
   * [Experimental](https://github.com/andreakarasho/ClassicUO/wiki/Option-Menu:-Experimental)
+
 [![**Donate**](https://img.shields.io/badge/paypal-donate-yellow.svg)](https://www.paypal.me/muskara) 
 
 [![Patreon](https://raw.githubusercontent.com/wiki/ocornut/imgui/web/patreon_02.png)](http://www.patreon.com/classicuo)
