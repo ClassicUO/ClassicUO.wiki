@@ -15,20 +15,25 @@ If your shard doesn't distribute the ClassicUO files, or if you want to use it o
   - Enter your username and password if you'd like it to be saved
   - Enter the server IP and port number.
   - Enter (or search for) the path to your UO files.  These are the actual game files for your server.
-  - If its not auto completed, enter your Client version number.
+  - If its not auto completed, enter your Client version number.  
+![](https://i.postimg.cc/PJ2fqkB7/profile.png)
+
 - If you'd like to use a plugin like Razor or ClassicAssist click on the `Plugins` tab
  - Download your plugin of choice and place it in a folder located at `/ClassicUOLauncher-win-x64-release/ClassicUO/Data/Plugins/NAME OF PLUGIN`  
 *(note 1: if the `Data` and `Plugins` folders aren't created, just create them in your file explorer)*  
 *(note 2: most plugins will be a zip file so the files will need to be extracted to the listed location.)*  
- - On the `Plugins` tab of the launcher click `Add` and navigate to the Plugin you just installed and click `Open`
--Click on `Save profile` and `BACK`
+ - On the `Plugins` tab of the launcher click `Add` and navigate to the Plugin you just installed and click `Open`  
+![](https://i.postimg.cc/nrHcZLw7/plugins.png)
+
+- Click on `Save profile` and `BACK`
 - Click `LAUNCH` and enjoy
 
 ---
 ### Notes
 
-- ClassicUO Launcher profiles are stored in `%appdata%/Roaming/ClassicUoLauncher`*
-- If you are having problems on a UNIX system, the launcher may need to gain access.  Run the following commands in terminal
+ClassicUO Launcher profiles are stored in `%appdata%/Roaming/ClassicUoLauncher`*
+
+If you are having problems on a UNIX system, the launcher may need to gain access.  Run the following commands in terminal  
 ```
 cd ./path_to_cuo_launcher
 chmod +x ClassicUOLauncher
