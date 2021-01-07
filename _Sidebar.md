@@ -13,6 +13,7 @@
   * [Custom Info Bar](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Info-Bar)
   * [Party Invite Gump](https://github.com/andreakarasho/ClassicUO/wiki/Party-Invite-Gump)
   * [World Map](https://github.com/andreakarasho/ClassicUO/wiki/World-Map)
+  * [Hold Item on Cursor](https://github.com/andreakarasho/ClassicUO/wiki/Hold-Item-on-Cursor)
 * **Options Menu**
   * [General](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-General)
   * [Sounds](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Sounds)
