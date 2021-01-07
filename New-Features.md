@@ -26,3 +26,4 @@ New Features
 * Increased Shop Gump Size
 * [Party Invite Gump](https://github.com/andreakarasho/ClassicUO/wiki/Party-Invite-Gump)
 * New World Map
+* [Item Hold on Cursor](https://github.com/andreakarasho/ClassicUO/wiki/Hold-Item-on-Cursor)
