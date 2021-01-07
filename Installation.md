@@ -9,8 +9,8 @@ If your shard doesn't distribute the ClassicUO files, or if you want to use it o
 - Extract the downloaded .zip file into a folder
 - Open the folder and run `ClassicUOLauncher.exe` or  `ClassicUOLauncher` if you are on an Unix system;
 - On the initial run the launcher will download the ClassicUO files, you will see a progress bar for the download. The launcher puts these files in the folder `/ClassicUOLauncher-win-x64-release/ClassicUO`
-- Set up a profile to connect to your shard by clicking 'Edit Profiles' and then 'Add'
-- On the `Profile` tab
+- Set up a profile to connect to your shard by clicking `Edit Profiles`
+- On the `Profile` tab click `Add`
   - Give your profile a name
   - Enter your username and password if you'd like it to be saved
   - Enter the server IP and port number.
