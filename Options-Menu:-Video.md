@@ -57,3 +57,9 @@
 **Shadows**: Shows shadows on the ground
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Show tree and rock shadows**
+
+---
+
+<h3><u>Filters</u></h3>
+
+**Filter type [TEST]**: Filter when zoomed it to attempt to smooth out pixelated graphic.  Choose from: [OFF], [ON [Anisotropic Clamp]], or [ON [Linear Clamp]]
