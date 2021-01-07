@@ -4,7 +4,7 @@ To remove an item use [alt + right click].
 
 Items can also be used directly from the counter bar by double clicking on the image.
 
-![](https://i.postimg.cc/FKX5XQYZ/counters.png)
+![](https://i.postimg.cc/0yk0zGhK/counters.png)
 
 **Enable Counters**: Enable the in game counter system
 
