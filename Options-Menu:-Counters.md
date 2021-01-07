@@ -10,7 +10,11 @@ Items can also be used directly from the counter bar by double clicking on the i
 
 **Highlight on use**: Highlights the counter item when used (_not implemented_)
 
+**Enable abbreviated amount values when amount is or exceeds**: Will change 2500 to 2.5k on the counter bar.
+
 **Highlight red when amount is below**: Set an amount to warn when the counters get below that number.  Box highlights red.
+
+---
 
 **Counter Layout**
 
