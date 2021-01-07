@@ -4,5 +4,5 @@ When using the Activated Chat System text input doesn't pass through to UO until
 
 ![](https://i.postimg.cc/qRQg5Spp/chat-box.gif)
 
-![](https://i.postimg.cc/HxTV3dDS/Speech.png)
+![](https://i.postimg.cc/2Sr24NL6/Speech.png)
 
