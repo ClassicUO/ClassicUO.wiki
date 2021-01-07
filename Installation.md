@@ -1,4 +1,4 @@
-If your shard doesn't distribute the ClassicUO files, or if you want to use it on a personal shard, the easiest way to install is by using the ClassicUO launcher.  The instructions below will guide you though the simple installation process.
+If your shard doesn't distribute the ClassicUO files, or if you want to use it on a personal shard, the easiest way to install is by using the ClassicUO launcher.  The instructions below will guide you though the simple installation process.  While the launcher is cross-platform, these directions were written for windows.  The steps should be very similar on any OS.
 
 ### Download
 
@@ -25,4 +25,11 @@ If your shard doesn't distribute the ClassicUO files, or if you want to use it o
 - Click `LAUNCH` and enjoy
 
 ---
-*Note: ClassicUO Launcher profiles are stored in `%appdata%/Roaming/ClassicUoLauncher`*
+### Notes
+
+- ClassicUO Launcher profiles are stored in `%appdata%/Roaming/ClassicUoLauncher`*
+- If you are having problems on a UNIX system, the launcher may need to gain access.  Run the following commands in terminal
+```
+cd ./path_to_cuo_launcher
+chmod +x ClassicUOLauncher
+```
