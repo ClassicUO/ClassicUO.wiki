@@ -1,1 +1,1 @@
-![Fonts](https://i.postimg.cc/4NYSVjsY/Fonts.png)
+![Fonts](https://i.postimg.cc/mZ1X4wGb/Fonts.png)
