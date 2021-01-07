@@ -1,1 +1,1 @@
-![Speech](https://i.postimg.cc/HxTV3dDS/Speech.png)
+![Speech](https://i.postimg.cc/2Sr24NL6/Speech.png)
