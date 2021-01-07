@@ -1,6 +1,6 @@
 ![](https://i.postimg.cc/SNDrhFNM/info-bar2.png)
 
-![](https://i.postimg.cc/BnbCZYXw/info-bar.png)
+![](https://i.postimg.cc/KzP17wMG/info-bar.png)
 
 **Show Info Bar**: Enables or disables the info bar.
 
