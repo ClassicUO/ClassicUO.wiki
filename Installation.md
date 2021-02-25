@@ -15,10 +15,13 @@ If your shard doesn't distribute the ClassicUO files, or if you want to use it o
 - Open the folder and run `ClassicUOLauncher.exe` or `ClassicUOLauncher` if you are on an Unix system.
 
 If you are having problems, the launcher may need to gain access.  
+
 **Windows**
+
 Run it as administrator or move the whole launcher folder to another location like `Documents` or `Desktop`
 
 **Linux/macOS**
+
 Run the following commands in terminal
 ```sh
 cd ./<path_to_cuo_launcher>
@@ -49,5 +52,6 @@ chmod +x ClassicUOLauncher
 ---
 ### Notes
 
-ClassicUO Launcher profiles are stored in `%appdata%/Roaming/ClassicUoLauncher`*
-Launcher updates automatically ClassicUO.
+- ClassicUO Launcher profiles are stored in `%appdata%/Roaming/ClassicUoLauncher`*
+- Launcher updates automatically ClassicUO.
+- Launcher can take several minutes to start up because it search for updates.
