@@ -1,9 +1,9 @@
-In addition of the UltimaLive implementation done by the great @SaschaKP, from this version ClassicUO allows the user to read an infinite numbers of maps without getting stucked with the 6 default maps provided by the game.
+In addition of the UltimaLive implementation done by the great @SaschaKP, from the version 0.1.6.0 ClassicUO allows the user to read an infinite numbers of maps without getting stucked with the 6 default maps provided by the game.
 
 If you use UltimaLive it may cause trubles.
 
 ### How to make it work
-Run ClassicUO with this arg: `maps_layouts "1234,567;4321,987;...;N_MAP_WIDTH,N_MAP_HEIGHT"`
+Run ClassicUO with this arg: `-maps_layouts "1234,567;4321,987;...;N_MAP_WIDTH,N_MAP_HEIGHT"`
 For each pairs of `"width,height"` separated by `;` ClassicUO will read these new maps size and <b>it will override the deafult ones</b>.
 From the sample above, my ClassicUO will read:
 ```
