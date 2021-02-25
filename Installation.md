@@ -45,9 +45,3 @@ chmod +x ClassicUOLauncher
 ### Notes
 
 ClassicUO Launcher profiles are stored in `%appdata%/Roaming/ClassicUoLauncher`*
-
-If you are having problems on a UNIX system, the launcher may need to gain access.  Run the following commands in terminal  
-```
-cd ./path_to_cuo_launcher
-chmod +x ClassicUOLauncher
-```
