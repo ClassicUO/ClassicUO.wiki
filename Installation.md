@@ -7,7 +7,20 @@ If your shard doesn't distribute the ClassicUO files, or if you want to use it o
 ### Installation
 
 - Extract the downloaded .zip file into a folder
-- Open the folder and run `ClassicUOLauncher.exe` or  `ClassicUOLauncher` if you are on an Unix system;
+- Open the folder and run `ClassicUOLauncher.exe` or  `ClassicUOLauncher` if you are on an Unix system.
+
+If you are having problems, the launcher may need to gain access.  
+**Windows**
+Run it as administrator.
+
+**Linux/macOS**
+
+Run the following commands in terminal
+```sh
+cd ./<path_to_cuo_launcher>
+chmod +x ClassicUOLauncher
+```
+
 - On the initial run the launcher will download the ClassicUO files, you will see a progress bar for the download. The launcher puts these files in the folder `/ClassicUOLauncher-win-x64-release/ClassicUO`
 - Set up a profile to connect to your shard by clicking `Edit Profiles`
 - On the `Profile` tab click `Add`
