@@ -37,6 +37,7 @@ chmod +x ClassicUOLauncher
   - Enter the server IP and port number.
   - Enter (or search for) the path to your UO files.  These are the actual game files for your server.
   - If its not auto completed, enter your Client version number.  
+- d
 ![](https://i.postimg.cc/3NRKvLkH/profile.png)
 
 - If you'd like to use a plugin like Razor or ClassicAssist click on the `Plugins` tab
