@@ -71,7 +71,7 @@ public void LaunchClassicUO()
     string cuopath = "./";
     string args = la.ToString();
 
-    string is_unix = Environment.OSVersion.Platform != PlatformID.Win32NT &&
+    bool is_unix = Environment.OSVersion.Platform != PlatformID.Win32NT &&
                      Environment.OSVersion.Platform != PlatformID.Win32Windows &&
                      Environment.OSVersion.Platform != PlatformID.Win32S &&
                      Environment.OSVersion.Platform != PlatformID.WinCE;
