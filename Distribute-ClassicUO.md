@@ -3,7 +3,7 @@ ClassicUO is distributed mainly with launcher. You can get a copy from [here](ht
 
 
 
-## How can i make my users to run ClassicUO wihout dealing with settings.json?
+## How can i make my users to run ClassicUO without dealing with settings.json?
 This is what ClassicUO NEEDS to run.
 You can add other args. Read [this one](https://github.com/andreakarasho/ClassicUO/wiki/Launch-Arguments) to get others arguments.
 
