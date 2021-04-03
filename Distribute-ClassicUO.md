@@ -11,7 +11,8 @@ You can add other args. Read [this one](https://github.com/andreakarasho/Classic
 
 
 ## ClassicUO and client.exe at the same folder level
-First of all ClassicUO 0.1.3.0 now can be placed into the UO directory and if you will run it without any settings.json or args, the game will search for the required uo files from this folder and the version will be automatically taken from the original client.exe.
+From 0.1.3.0 version, ClassicUO can be placed into your Ultima Online game directory without dealing with the settings.json or any external arg.
+Infact ClassicUO will search for the required uo files from that folder and the version will be automatically taken from the original client.exe.
 So we can drop the `-uopath` and `-clientversion` args.
 
 **`ClassicUO.exe -ip "SERVER_ADDRESS" -port PORT_NUMBER`**
