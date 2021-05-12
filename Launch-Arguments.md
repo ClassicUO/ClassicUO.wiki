@@ -18,7 +18,9 @@
 
 `lastcharactername` or `lastcharname`: auto logs in the last character (case sensitive)
 
-`lastservernum`: server index to connect [min: 1, max: N/A]
+`lang`: 3 letters language (ex: "ENU")
+
+`last_server_name`: server name to connect (case sensitive)
    
 `fps`: sets the FPS limit for the client [min: 15, max: 250]
 
