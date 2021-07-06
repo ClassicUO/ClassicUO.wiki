@@ -1,6 +1,7 @@
 * [**Home**](https://github.com/andreakarasho/ClassicUO/wiki)
 * **Starting guide**
   * [Installation](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
+  * [Setup plugins & assistants](https://github.com/andreakarasho/ClassicUO/wiki/Setup-Plugins-&-Assistants)
   * [Distribute ClassicUO](https://github.com/andreakarasho/ClassicUO/wiki/Distribute-ClassicUO)
   * [Launch Args](https://github.com/andreakarasho/ClassicUO/wiki/Launch-Arguments)
   * [FAQ](https://github.com/andreakarasho/ClassicUO/wiki/Frequently-Asked-Questions)
