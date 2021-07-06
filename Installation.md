@@ -11,7 +11,7 @@ If your shard doesn't distribute the ClassicUO files, or if you want to use it o
 - Download the launcher from [https://www.classicuo.eu/](https://www.classicuo.eu/)
 
 ---
-# Installation on Windows
+# Windows
 ### Prerequisites
 - Install latest VC++ redist from here: https://aka.ms/vs/16/release/vc_redist.x64.exe
 
@@ -22,7 +22,7 @@ If your shard doesn't distribute the ClassicUO files, or if you want to use it o
 If you are having problems, the launcher may need to gain access. Run it as administrator or move the whole launcher folder to another location like `Documents` or `Desktop`.  
 
 ---
-# Installation on Linux
+# Linux
 ### Prerequisites
 - Install zlib with the following command 
 
@@ -48,7 +48,7 @@ chmod +x ClassicUOLauncher
 ```
 
 ---
-# Installation on macOS
+# macOS
 ### Prerequisites
 - You will need Brew. Install it with the command 
 ```sh
