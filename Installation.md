@@ -84,17 +84,6 @@ chmod +x ClassicUOLauncher
 - Completed Profile page should look similar to below.    
 ![](https://i.postimg.cc/3NRKvLkH/profile.png)
 
-- If you'd like to use a plugin like Razor or ClassicAssist click on the `Plugins` tab
- - Download your plugin of choice and place it in a folder located at `/ClassicUOLauncher-win-x64-release/ClassicUO/Data/Plugins/NAME OF PLUGIN`  
-*(note 1: if the `Data` and `Plugins` folders aren't created, just create them in your file explorer)*  
-*(note 2: most plugins will be a zip file so the files will need to be extracted to the listed location.)*  
- - On the `Plugins` tab of the launcher click `Add` and navigate to the Plugin you just installed and click `Open`  
-![](https://i.postimg.cc/nrHcZLw7/plugins.png)
-
-
-- Click on `Save profile` and `BACK`
-- Click `LAUNCH` and enjoy
-
 ---
 # Notes
 
