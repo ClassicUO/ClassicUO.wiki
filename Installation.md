@@ -74,13 +74,13 @@ chmod +x ClassicUOLauncher
 ---
 # How do i start to play?
 - On the initial run the launcher will download the ClassicUO files, you will see a progress bar for the download. The launcher puts these files in the folder `/ClassicUOLauncher-{win|linux|osx}-x64-release/ClassicUO`
-- Set up a profile to connect to your shard by clicking `Edit Profiles`
+- Set up a profile to connect to your shard by clicking `Edit Profiles` [or if it's your first run hit the big button `Create your first profile!`
 - On the `Profile` tab click `Add`
   - Give your profile a name
   - Enter your username and password if you'd like it to be saved
   - Enter the server IP and port number.
   - Enter (or search for) the path to your UO files.  These are the actual game files for your server.
-  - If its not auto completed, enter your Client version number.  
+  - If its not auto completed, enter your Client version number that you want emulate [examples: like `2.0.4c` or `7.0.50.1`].  
 - Completed Profile page should look similar to below.    
 ![](https://i.postimg.cc/3NRKvLkH/profile.png)
 
@@ -90,6 +90,7 @@ chmod +x ClassicUOLauncher
 *(note 2: most plugins will be a zip file so the files will need to be extracted to the listed location.)*  
  - On the `Plugins` tab of the launcher click `Add` and navigate to the Plugin you just installed and click `Open`  
 ![](https://i.postimg.cc/nrHcZLw7/plugins.png)
+
 
 - Click on `Save profile` and `BACK`
 - Click `LAUNCH` and enjoy
