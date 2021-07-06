@@ -73,7 +73,7 @@ chmod +x ClassicUOLauncher
 
 ---
 # How do i start to play?
-- On the initial run the launcher will download the ClassicUO files, you will see a progress bar for the download. The launcher puts these files in the folder `/ClassicUOLauncher-{win|linux|osx}-x64-release/ClassicUO`
+- On the initial run the launcher will download the ClassicUO files, you will see a progress bar for the download. The launcher puts these files in the folder `<classicuolauncher_folder>/ClassicUO/`
 - Set up a profile to connect to your shard by clicking `Edit Profiles` [or if it's your first run hit the big button `Create your first profile!`
 - On the `Profile` tab click `Add`
   - Give your profile a name
