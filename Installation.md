@@ -83,6 +83,10 @@ chmod +x ClassicUOLauncher
   - If its not auto completed, enter your Client version number that you want emulate [examples: like `2.0.4c` or `7.0.50.1`].  
 - Completed Profile page should look similar to below.    
 ![](https://i.postimg.cc/3NRKvLkH/profile.png)
+---
+
+# Plugins and Assistants
+[Click here to setup your plugins!](https://github.com/andreakarasho/ClassicUO/wiki/Setup-Plugins-&-Assistants)
 
 ---
 # Notes
