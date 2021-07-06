@@ -19,6 +19,7 @@ If you are having problems, the launcher may need to gain access.
 **Windows**
 
 Run it as administrator or move the whole launcher folder to another location like `Documents` or `Desktop`.
+
 Install latest VC++ redist from here: https://aka.ms/vs/16/release/vc_redist.x64.exe
 
 **Linux/macOS**
