@@ -108,7 +108,7 @@ cd <cuo_launcher_path>
 
 Values accepted by the FNA command `/gldevice` are:
 
-`OpenGL`, `Metal`, `DirectX`, `Vulkan`.
+`OpenGL`, `Metal`, `D3D11`, `Vulkan`.
 
 
 # Notes
