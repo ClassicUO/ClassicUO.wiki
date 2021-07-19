@@ -24,15 +24,15 @@ If you are having problems, the launcher may need to gain access. Run it as admi
 
 # Linux
 ### Prerequisites
-- Install zlib with the following command 
+- Install `zlib` & `libgdiplus` with the following command 
 
 Ubuntu/Mint
 ```sh
-sudo apt-get install -y libz-dev
+sudo apt-get install -y libz-dev libgdiplus
 ```
 RedHat-based: Fedora, Oracle Linux, etc
 ```sh
-sudo dnf install zlib-devel
+sudo dnf install zlib-devel libgdiplus
 ```
 
 ### Installation
