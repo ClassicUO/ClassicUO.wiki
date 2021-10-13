@@ -113,6 +113,6 @@ Values accepted by the FNA command `/gldevice` are:
 
 # Notes
 
-- ClassicUO Launcher profiles are stored in `%appdata%/Roaming/ClassicUoLauncher`*
-- Launcher updates automatically ClassicUO.
-- Launcher can take several minutes to start up because it search for updates.
+- ClassicUO Launcher profiles are stored in `%appdata%/Roaming/ClassicUoLauncher`
+- The ClassicUO Launcher updates the client automatically.
+- The launcher can take several minutes to start up because it's searching for updates.
