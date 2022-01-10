@@ -57,3 +57,5 @@
 `plugins`: define your plugin path like `-plugins "./folder/plugin.dll,./folder2/plugin2.dll"`
 
 `maps_layouts`: endless maps count. format: `"width,height;width1,height1;...;widthN,heightN"`
+
+`filesoverride` or `uofilesoverride`: specify a path to a [text file containing entries](https://github.com/ClassicUO/ClassicUO/pull/1310) of game files to override.
