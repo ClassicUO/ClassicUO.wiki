@@ -52,3 +52,5 @@ You may have sets of zones in files provided specifically by your shard's launch
 The entry labeled `Reload Map Zones` will re-scan your system for `.zones.json` files in case you acquire such files and want to add them while ClassicUO is running.
 
 For shard launcher maintainers and the technically inclined, there is a  [tool available for creating these files](https://github.com/rsuperior/guardlines-to-polygons) with some documentation.
+
+![](https://user-images.githubusercontent.com/97489744/149636011-320ba519-4ec3-4a4a-956b-c3b444b3fda8.gif)
