@@ -18,6 +18,7 @@
   * [Hold Item on Cursor](https://github.com/andreakarasho/ClassicUO/wiki/Hold-Item-on-Cursor)
   * [Resizable Shop Gump](https://github.com/andreakarasho/ClassicUO/wiki/Resizable-Shop-Gump)
   * [Macro Buttons](https://github.com/andreakarasho/ClassicUO/wiki/Macro-Buttons)
+  * [Custom Light Colors](https://github.com/andreakarasho/ClassicUO/wiki/Custom-Light-Colors)
 * **Options Menu**
   * [General](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-General)
   * [Sounds](https://github.com/andreakarasho/ClassicUO/wiki/Options-Menu:-Sounds)
