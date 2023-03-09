@@ -31,4 +31,5 @@
 |`plugins`|define your plugin path like `-plugins "./folder/plugin.dll,./folder2/plugin2.dll"`|
 |`maps_layouts`|endless maps count. format: `"width,height;width1,height1;...;widthN,heightN"`|
 |`filesoverride` or `uofilesoverride`|specify a path to a text file containing entries of game files to override. Example format for. text file: `map0.mul=c:\path\to\my\map0.mul`|
+|`profilespath`|specify an alternate path for character profiles. e.g. `-profilespath c:\uoprofiles` (absolute),  `-profilespath Data\Profiles_2` (relative to the ClassicUO executable)
 |`packetlog`| networking traffic is saved in a log file in `"./ClassicUO/Logs"`|
