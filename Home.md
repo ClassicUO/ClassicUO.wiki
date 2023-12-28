@@ -3,6 +3,6 @@
 </p>
 
 ## Getting started!
-- [Install the Launcher](https://github.com/andreakarasho/ClassicUO/wiki/Installation)
-- [Setup plugins & assistants](https://github.com/andreakarasho/ClassicUO/wiki/Setup-Plugins-&-Assistants)
+- [Install the Launcher](https://github.com/ClassicUO/ClassicUO/wiki/Installation)
+- [Setup plugins & assistants](https://github.com/ClassicUO/ClassicUO/wiki/Setup-Plugins-&-Assistants)
 - Enjoy! 
